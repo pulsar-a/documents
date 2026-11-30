@@ -31,6 +31,9 @@ speech voices; on a Mac, the Mac's own voices). Uku never sends the text to an o
 
 Searching your files reads them on your computer when you search. Uku doesn't build or keep a search index on disk.
 
+To show what changed in a document since its last commit, Uku asks Git, if it is installed on your computer, for the
+document as that commit has it. It only reads; nothing is sent anywhere. (Not in the Mac App Store edition.)
+
 If your files are in a cloud folder such as iCloud Drive, Dropbox, OneDrive or on a network drive, that service syncs
 them under its own privacy policy. That is your own choice and your own service: Uku only reads and writes the files on
 your computer, and I receive nothing from it.
