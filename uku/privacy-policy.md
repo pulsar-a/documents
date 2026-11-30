@@ -4,7 +4,7 @@ permalink: /uku/privacy/
 
 # Uku: Privacy Policy
 
-**Last updated: November 27, 2026**
+**Last updated: November 30, 2026**
 
 Uku is a Markdown reader for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Uku.
@@ -12,7 +12,7 @@ happens to your information when you use Uku.
 > **The short version: I don't collect any data from Uku.**
 >
 > - **Your documents stay on your computer.** Uku reads and edits the Markdown files and folders you open, where they
->   are. Its settings and logs are kept only on your computer too.
+>   are. Its settings, its logs and the copies it keeps to show what changed are kept only on your computer too.
 > - **Nothing about you or your documents is sent to me.** Uku has no account, no analytics, no ads, no crash
 >   reporting of its own and no tracking.
 > - **Uku goes online only when you ask it to:** to check for updates, or to load a picture from the web. Both are off
@@ -23,7 +23,7 @@ happens to your information when you use Uku.
 ## Your documents stay on your computer
 
 Uku opens the Markdown files and folders you choose, reads them where they are and, when you edit a document, saves it
-back to the same file. It doesn't copy or upload your documents anywhere. Diagrams, math, syntax highlighting and
+back to the same file. It doesn't upload your documents anywhere. Diagrams, math, syntax highlighting and
 everything else on the page are drawn on your computer.
 
 **Read aloud** uses the voices installed on your computer, through your system's own speech (on Windows, Windows'
@@ -53,6 +53,9 @@ folder. Settings ▸ Advanced shows where they are and opens them.
   agents. You can clear the recent list in the app (⋯ ▸ Recent ▸ *Clear list*).
 - **Themes of your own** (Settings ▸ Appearance, *Edit* on *Custom light* or *Custom dark*), once you change one, are
   kept as two small files of colors in a `themes` folder there.
+- **Copies of the documents you read**: to show what changed in a document since you last read it, Uku keeps a
+  compressed copy of each document you read (at most 64 MB in all, the oldest removed first) in a `read` folder there.
+  Turn off Settings ▸ Reading ▸ *Show what changed* and Uku keeps none and deletes them.
 - **Logs** hold warnings and errors with their technical details, which can include the paths of files and folders
   Uku couldn't read, watch or save. Uku writes them only when something goes wrong.
 - **Updates** you download in the editions that update themselves are kept in an `updates` folder there until they are
