@@ -129,7 +129,8 @@ computer (Claude Code's in `~/.claude`, Codex's in `~/.codex`) to find the sessi
 wrote. On a Mac App Store edition, it reads Claude Code's folder only after you allow it. From these, Uku keeps only
 each session's title, the agent's name, the project folder, and the names of the files with when they changed, in a
 `sessions` folder (`%USERPROFILE%\.uku` on Windows, Uku's own folder on macOS and Linux). Nothing else of your
-conversations is kept. A session is kept for 30 days after it was last active; *Clear session data…* in Settings ▸ AI
+conversations is kept. When you open a file from the Sessions tab, Uku also reads Claude Code's record of that session
+for the file as it was before the session, to show what changed; that isn't kept either. A session is kept for 30 days after it was last active; *Clear session data…* in Settings ▸ AI
 agents deletes them all now.
 
 ## No analytics, no ads, no tracking
