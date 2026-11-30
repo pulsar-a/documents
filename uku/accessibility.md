@@ -4,7 +4,7 @@ permalink: /uku/accessibility/
 
 # Uku: Accessibility
 
-**Last updated: November 27, 2026**
+**Last updated: November 30, 2026**
 
 Uku should work for everyone: whether you read with a mouse, only the keyboard, a switch, your voice or a screen reader;
 whether you need more contrast, larger text, more space between the lines, less motion or the text read aloud. This page
@@ -127,6 +127,7 @@ Everything in Uku can be done without a mouse.
 | Fold / unfold all sections | Ctrl+Shift+C / Ctrl+Shift+E |
 | Everything on the page, by kind (headings, links, tables, pictures…) | Ctrl+J |
 | Where am I (the section, how far you've read) | Ctrl+Shift+I |
+| What changed since you last read the document / next, previous change | Ctrl+Shift+D / F7, Shift+F7 |
 | Scroll the page | Space / Shift+Space, Page Up / Page Down, arrows, Home / End |
 | Find in the document | Ctrl+F, then Enter / Shift+Enter (or F3 / Shift+F3; Mac: ⌘G / ⇧⌘G) |
 | Search the files | Ctrl+Shift+F |
