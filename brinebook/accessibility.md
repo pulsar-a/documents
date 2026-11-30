@@ -4,7 +4,7 @@ permalink: /brinebook/accessibility/
 
 # Brinebook: Accessibility
 
-**Last updated: November 20, 2026**
+**Last updated: November 30, 2026**
 
 Brinebook should work for everyone: whether you use a mouse, only the keyboard, your voice or a screen reader; whether
 you need more contrast, larger text or less motion. This page lists what Brinebook does for that on Windows, macOS and
@@ -42,6 +42,9 @@ Nothing in Brinebook is told only by color:
 - Wherever a color marks a kind of thing, its name is beside it.
 - A rating has its number of stars named, and a failed ferment says *Failed* and why.
 - The pH line marks pH 4.6 with a dashed line, named in words.
+- On the pH scale under the journal's fields, the needle turns green or red, and its place beside the mark named
+  *≤ 4.6* says the same. On the temperature scale, the zone the needle is in is named under it, with a swatch of its
+  color, and what that temperature does is said in words.
 
 ## Less motion
 
@@ -71,6 +74,7 @@ Everything in Brinebook can be done without a mouse, with a visible focus ring o
 | Paste copied photos | Ctrl+V outside a field |
 | Search the settings | Ctrl+F in Settings |
 | A photo shown large: the one before / after, first / last | ← / →, Home / End |
+| The temperature scale: what the zone before / after, the coldest / warmest does | ← / →, Home / End |
 | The photo editor: rotate right / left | R / Shift+R |
 | The photo editor: move the crop by 1 % / 10 % | Arrows / Shift+arrows |
 | The photo editor: make the crop wider, narrower, taller, shorter | Alt+arrows |
@@ -98,6 +102,9 @@ Brinebook works with Narrator and NVDA on Windows, VoiceOver on the Mac and Orca
 - **Headings** carry their level, and the rail on the left is a landmark.
 - **The salt to add** is read out as it changes while you type the weights.
 - **The pH line** is read in words.
+- **The pH and temperature scales** are read in words: the reading typed and what it means (*pH 4.2: acidic enough to
+  be safe*; *25 °C: Fast and sharp* and what that does), and on the temperature scale each zone as the arrow keys
+  reach it.
 - **Each star** of a rating says how many stars it gives.
 - **What happened is said** without moving the keyboard: *Added to the log*, *Caraway sauerkraut deleted*, how many
   settings a search found.
