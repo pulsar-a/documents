@@ -4,7 +4,7 @@ permalink: /hatli/privacy/
 
 # Hatli: Privacy Policy
 
-**Last updated: November 25, 2026**
+**Last updated: December 2, 2026**
 
 Hatli is an email app for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Hatli.
@@ -90,7 +90,10 @@ Settings ▸ Storage shows how much space each part takes and opens the folder.
   are deleted after 14 days.
 - **Notifications.** When new mail comes to an inbox while Hatli is open, Hatli asks your system to show a
   notification with the sender and the subject (Settings ▸ Notifications can make it say only that new mail came,
-  turn notifications off, or mute them every day between two times; a muted group stays quiet). Your system keeps its notifications in its own
+  turn notifications off, or mute them every day between two times; a muted group stays quiet). On Windows, an event's
+  reminder is one of these notifications too, with its title, time and place (only *Event reminder* when Settings ▸
+  Notifications says to show only that new mail came, or none of them in Windows' notifications when you turn that
+  off there); its Snooze, Dismiss and Join go back to Hatli. Your system keeps its notifications in its own
   notification center and may show them on the lock screen. On Windows, outside the Microsoft Store edition, the
   name they are shown under is written in your user's registry (`Software\Classes\AppUserModelId\Hatli.Mail`).
   Nothing about them is sent over the internet.
@@ -102,9 +105,9 @@ Settings ▸ Storage shows how much space each part takes and opens the folder.
   mode and keeps no mail there.
 
 **Passwords and sign-in tokens are never in these files.** They are kept in your system's own keychain: Windows
-Credential Manager, or the macOS Keychain (on this Mac only, never synced to iCloud). On Linux, until Hatli supports
-the Secret Service, your password is kept only in memory while Hatli runs, and an encrypted account's mail and your
-drafts aren't kept on disk at all.
+Credential Manager, the macOS Keychain (on this Mac only, never synced to iCloud), or on Linux your desktop's keyring
+(the Secret Service: GNOME Keyring, KWallet). On a Linux system without one, your password is kept only in memory
+while Hatli runs, and an encrypted account's mail and your drafts aren't kept on disk at all.
 
 None of this leaves your computer. **Removing an account** removes its mail, its key and its password from your
 computer (the mail stays on your provider's servers). Uninstalling Hatli doesn't always remove its folders: to remove
@@ -119,7 +122,7 @@ sent to that same provider, and only that (Google asks you first to let Hatli ch
 contact at your provider only when you delete it in Hatli, a few seconds later (so you can undo it), and never writes
 over, or deletes, a contact changed there meanwhile. A change waiting to be sent is kept with the copy.
 **The copy is encrypted** (ChaCha20-Poly1305) with its own random key in your system's keychain, whatever you chose for the mail;
-where there is no keychain (Linux, for now) it is kept only in memory while Hatli runs. Turning the switch off, or
+where there is no keychain (a Linux system without a keyring) it is kept only in memory while Hatli runs. Turning the switch off, or
 removing the account, removes the copy and its key from your computer.
 
 Calendars: if you turn on *Sync calendar* for an account (Add account asks; the account's settings change it), Hatli
