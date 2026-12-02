@@ -91,11 +91,12 @@ Settings ▸ Storage shows how much space each part takes and opens the folder.
 - **Notifications.** When new mail comes to an inbox while Hatli is open, Hatli asks your system to show a
   notification with the sender and the subject (Settings ▸ Notifications can make it say only that new mail came,
   turn notifications off, or mute them every day between two times; a muted group stays quiet). On Windows, an event's
-  reminder is one of these notifications too, with its title, time and place (only *Event reminder* when Settings ▸
+  reminder is one of these notifications too, with its title and time (only *Event reminder* when Settings ▸
   Notifications says to show only that new mail came, or none of them in Windows' notifications when you turn that
   off there); its Snooze, Dismiss and Join go back to Hatli. Your system keeps its notifications in its own
   notification center and may show them on the lock screen. On Windows, outside the Microsoft Store edition, the
-  name they are shown under is written in your user's registry (`Software\Classes\AppUserModelId\Hatli.Mail`).
+  name and icon they are shown under are written in your user's registry (`Software\Classes\AppUserModelId\Hatli.Mail`);
+  the icon is a copy of Hatli's own, in Hatli's folder.
   Nothing about them is sent over the internet.
 - **Your default email app**, only if you choose it: Settings ▸ General ▸ *Make Default* asks your system to open email
   links in Hatli (on Windows, in Windows' own settings; on macOS, your Mac asks you first). On Windows, a copy of Hatli
