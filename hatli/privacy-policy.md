@@ -91,7 +91,7 @@ Settings ▸ Storage shows how much space each part takes and opens the folder.
 - **Notifications.** When new mail comes to an inbox while Hatli is open, Hatli asks your system to show a
   notification with the sender and the subject (Settings ▸ Notifications can make it say only that new mail came,
   turn notifications off, or mute them every day between two times; a muted group stays quiet). On Windows, an event's
-  reminder is one of these notifications too, with its title and time (only *Event reminder* when Settings ▸
+  reminder is one of these notifications too, with its title, its time and how many people are invited (only *Event reminder* when Settings ▸
   Notifications says to show only that new mail came, or none of them in Windows' notifications when you turn that
   off there); its Snooze, Dismiss and Join go back to Hatli. Your system keeps its notifications in its own
   notification center and may show them on the lock screen. On Windows, outside the Microsoft Store edition, the
