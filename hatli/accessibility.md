@@ -4,7 +4,7 @@ permalink: /hatli/accessibility/
 
 # Hatli: Accessibility
 
-**Last updated: November 18, 2026**
+**Last updated: December 2, 2026**
 
 Hatli should work for everyone: whether you read and write your mail with a mouse, only the keyboard, a switch, your
 voice or a screen reader; whether you need more contrast, larger text or less motion. This page lists what Hatli does
@@ -22,7 +22,7 @@ Shortcuts are written for Windows and Linux; on a Mac, use ⌘ for Ctrl.
 ## See it the way you need
 
 - **Themes.** Settings ▸ Appearance: *System* (the default) follows your system's light or dark setting, or choose
-  *Light*, *Sand*, *Aurora*, *Dark*, *Forest*, *Midnight*, *High contrast* or *High contrast light*, and one of nine
+  *Light*, *Sand*, *Aurora*, *Dark*, *Charcoal*, *Midnight*, *High contrast* or *High contrast light*, and one of nine
   accent colors. You can choose which theme your system's light and dark each show, and make two themes of your own
   from any of them.
 - **High contrast, dark or light**, at a contrast of 7:1 or more.
