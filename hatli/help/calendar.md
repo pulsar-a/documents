@@ -44,6 +44,10 @@ In an event:
 - **Alert**: when to remind you, from the event's time to a week before; up to five. New events get 15 minutes before,
   all-day events none (Settings ▸ Notifications ▸ **Alert for new events**).
 
+To send an event to someone, choose **Forward** (the arrow at the top of its details). Hatli opens a new message with
+the event attached as a file they can add to their calendar, and says what, when and where in its text. You choose who
+gets it and send it yourself. The event's guests aren't in the file, so their addresses aren't passed on.
+
 ## Reminders
 
 While Hatli is open, an event's alert shows a reminder (Settings ▸ Notifications ▸
