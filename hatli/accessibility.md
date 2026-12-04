@@ -4,7 +4,7 @@ permalink: /hatli/accessibility/
 
 # Hatli: Accessibility
 
-**Last updated: December 2, 2026**
+**Last updated: December 4, 2026**
 
 Hatli should work for everyone: whether you read and write your mail with a mouse, only the keyboard, a switch, your
 voice or a screen reader; whether you need more contrast, larger text or less motion. This page lists what Hatli does
@@ -83,6 +83,7 @@ Everything in Hatli can be done without a mouse. Single letters act only when yo
 | Refresh | F5 |
 | Text size larger / smaller / 100 % | Ctrl+= / Ctrl+- / Ctrl+0 |
 | Settings | Ctrl+, |
+| Hatli Help | F1 (on a Mac, also ⌘?) |
 | Close the palette or a dialog, leave focus mode, clear the search | Esc |
 | Quit | Ctrl+Q |
 
