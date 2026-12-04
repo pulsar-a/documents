@@ -22,7 +22,8 @@ explains each kind.
 - **Mail, Contacts and Calendar**: the column at the far left (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>1</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>2</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>3</kbd>).
 - **The sidebar**: your **Mailboxes** (Inbox, Pinned, Flagged, Snoozed, Drafts, Sent, Archive, Spam, Trash) across
   your accounts, and each of your **Accounts** with its own folders. **Edit** on the Mailboxes heading chooses
-  which show.
+  which show. Drag a mailbox, or a folder or label you pinned among them, to put them in your order (or
+  <kbd>Alt</kbd>+<kbd>↑</kbd> and <kbd>Alt</kbd>+<kbd>↓</kbd> on it, *Move up* and *Move down* in its right-click menu).
 - **The message list**, and **the conversation** you choose in it.
 - **Search mail** at the top: see [Search](search.md).
 - **The ⋯ menu**: a new message, Add account, Settings, Help and more. On a Mac, these are in the menu bar.

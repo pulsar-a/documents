@@ -22,6 +22,7 @@ Single letters act only when you aren't typing in a text field.
 | Search | <kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>F</kbd> |
 | Send a message; save an event or a contact | <kbd>Ctrl</kbd>+<kbd>Enter</kbd> |
 | Move between the sidebar, the message list and the message | <kbd>F6</kbd> |
+| Move a mailbox up or down in the sidebar | <kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>Alt</kbd>+<kbd>↓</kbd> |
 | Refresh | <kbd>F5</kbd> |
 | Settings | <kbd>Ctrl</kbd>+<kbd>,</kbd> |
 | Hatli Help | <kbd>F1</kbd> |
