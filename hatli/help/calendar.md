@@ -1,0 +1,47 @@
+---
+permalink: /hatli/help/calendar/
+---
+
+# Calendar and invitations
+
+Hatli shows your accounts' calendars beside your mail, kept encrypted on this computer and synced every 15 minutes.
+
+## Which calendars
+
+- **Gmail** and **Outlook**: when the account signs in in your browser (with Google, with Microsoft).
+- **iCloud Mail**, **Fastmail** and **Yahoo Mail**: through their calendar servers.
+- Other accounts: where their provider offers a standard calendar server. Otherwise Hatli says it can't sync this
+  provider's calendars yet.
+
+**Sync calendar** is in the account's settings, under *Contacts and calendar*.
+
+## Answering an invitation
+
+An invitation in a message shows a card with **Accept**, **Maybe** and **Decline**, and says where your answer goes.
+
+- Your answer is sent to the organizer as a message (*Accepted:*, *Tentative:* or *Declined:* and the event's title),
+  with Undo.
+- **Accept** and **Maybe** put the event in your calendar; **Decline** takes it out.
+- The card says when the event clashes with another.
+
+In Calendar, **Needs reply** lists the invitations you haven't answered.
+
+## Adding and changing events
+
+Choose **New event** in Calendar. Events from an account's calendar can be changed in Hatli only when **Edit calendar**
+is on in the account's settings (it's off until you turn it on); your changes are then saved to the calendar on the
+server too. Without it, events you add are kept on this computer only.
+
+In an event:
+
+- **Show as**: *Busy* or *Free*: whether the time shows as taken to people who share your calendar.
+- **Private**: only you see what it is; others who share this calendar see only that you are busy.
+- **Alert**: when to remind you, from the event's time to a week before; up to five. New events get 15 minutes before,
+  all-day events none (Settings ▸ Notifications ▸ **Alert for new events**).
+
+## Reminders
+
+While Hatli is open, an event's alert shows a reminder (Settings ▸ Notifications ▸
+**Event reminders**). In Hatli's **Reminders** window you can **Snooze** it for 5 minutes to an hour, **Dismiss**
+it, or join an online meeting. On Windows, reminders come as Windows' own notifications, with Snooze and Dismiss,
+unless you turn off **Show as Windows notifications**.
