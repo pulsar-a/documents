@@ -27,6 +27,7 @@ attachments. Every word must match; capitals and accents don't matter.
 | `is:unread`, `is:read` | unread or read messages |
 | `is:flagged`, `is:pinned` | flagged or pinned messages |
 | `category:newsletters` | a category: `primary`, `people`, `updates`, `newsletters` or `receipts` |
+| `in:sent` | messages in a folder of every account searched: `inbox`, `sent`, `drafts`, `archive`, `spam` or `trash`, whichever mailbox is shown; `-in:trash` leaves it out |
 | `after:2026-11-01` | messages from that day on |
 | `before:2026-11-01` | messages before that day |
 
