@@ -36,7 +36,8 @@ settings for one app, not the password you sign in to the provider with.
 
 1. Make an app password at your provider:
    [iCloud](https://support.apple.com/102654), [Fastmail](https://www.fastmail.help/hc/en-us/articles/360058752854)
-   or [Yahoo](https://help.yahoo.com/kb/SLN15241.html).
+   or [Yahoo](https://help.yahoo.com/kb/SLN15241.html). Add account links your provider's page too, under
+   **App password**: *How to make an app password for …* opens it in your browser.
 2. In Hatli, fill in **Email address**, **Your name** (what people see as the sender) and **App password**.
 3. Choose **Add account**.
 
