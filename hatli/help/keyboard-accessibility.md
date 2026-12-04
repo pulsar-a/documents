@@ -13,7 +13,7 @@ Single letters act only when you aren't typing in a text field.
 
 | Action | Keys |
 | --- | --- |
-| Command palette: every command, every group, any message | <kbd>Ctrl</kbd>+<kbd>K</kbd> |
+| Command palette: every command, every group, any message, Hatli Help | <kbd>Ctrl</kbd>+<kbd>K</kbd> |
 | New message | <kbd>Ctrl</kbd>+<kbd>N</kbd> or <kbd>C</kbd> |
 | Next or previous conversation | <kbd>J</kbd> <kbd>K</kbd> |
 | Reply, reply all, forward | <kbd>R</kbd> <kbd>Shift</kbd>+<kbd>R</kbd> <kbd>F</kbd> |

@@ -37,7 +37,8 @@ Settings ▸ Groups; <kbd>Ctrl</kbd>+<kbd>1</kbd> to <kbd>Ctrl</kbd>+<kbd>9</kbd
 ## The command palette
 
 <kbd>Ctrl</kbd>+<kbd>K</kbd> opens the command palette: type a command, a group or a message, and choose it. It finds messages in all your
-accounts.
+accounts, and the places in Hatli Help that answer what you type (*Help: Setting up your own server › Outgoing mail
+(SMTP)*), which open Help there.
 
 ## Focus mode
 
