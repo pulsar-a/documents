@@ -44,6 +44,13 @@ In an event:
 - **Alert**: when to remind you, from the event's time to a week before; up to five. New events get 15 minutes before,
   all-day events none (Settings ▸ Notifications ▸ **Alert for new events**).
 
+To find a time that suits your guests, choose **Schedule…** under them. Hatli shows the event's day with the times
+each guest is busy, and your event's time outlined over them; change the date or time and it follows. Hatli asks your
+calendar's provider only when you open it, and only when each guest is busy, never what they are doing; it keeps none
+of it. Guests whose calendar your provider can't see show as *Not known*. **Schedule…** is there for events in a
+calendar Hatli syncs from your account (Settings ▸ Accounts ▸ the account ▸ **Sync
+calendar**).
+
 To send an event to someone, choose **Forward** (the arrow at the top of its details). Hatli opens a new message with
 the event attached as a file they can add to their calendar, and says what, when and where in its text. You choose who
 gets it and send it yourself. The event's guests aren't in the file, so their addresses aren't passed on.

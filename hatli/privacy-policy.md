@@ -4,7 +4,7 @@ permalink: /hatli/privacy/
 
 # Hatli: Privacy Policy
 
-**Last updated: December 2, 2026**
+**Last updated: December 4, 2026**
 
 Hatli is an email app for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Hatli.
@@ -142,6 +142,13 @@ as a message, as described above). **The copy is encrypted** the same way, with 
 there is no keychain it is kept only in memory. Turning the switch off, or removing the account, removes the copy, the
 events you added to it and its key from your computer. Events you write in a calendar that isn't synced are kept on
 your computer only.
+
+Free and busy times: when you choose *Schedule…* in an event's window, and only then, Hatli asks the provider of the
+event's calendar when its guests are busy, through that calendar's account and with the access it already has for
+your calendars (Google Calendar's `freeBusy`, Microsoft Graph's `getSchedule`, or your calendar server's scheduling
+outbox, where it has one). It sends the guests' addresses (at most 50) and the day, nothing else. What comes back is
+only when each guest is busy, never what they are doing; Hatli shows it while the window is open and keeps none of it.
+A guest whose provider doesn't say is shown as not known.
 
 ## When Hatli connects to the internet
 
