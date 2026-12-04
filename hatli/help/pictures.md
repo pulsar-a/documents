@@ -34,7 +34,9 @@ made for counting. Hatli finds them in the message itself, and says how many it 
 
 ## Privacy settings
 
-- **Pictures from the web**: *Ask first* (the default), *Only from senders I trust*, or *Always load*.
+- **Pictures from the web**: *Ask first* (the default), *Only from senders I trust*, or *Always load*. With *Only
+  from senders I trust*, Hatli doesn't ask: a message from anyone else says in a quiet line that its pictures are
+  blocked, and offers only **Always load from this sender**.
 - **Fonts from the web**: off by default. When on, they load only for messages whose pictures you loaded.
 - **Company logos**: off by default. When on, Hatli shows a company's logo instead of its initials, asking the
   company's own website for its icon: that website learns your IP address, though not which message you got. Personal
