@@ -4,7 +4,7 @@ permalink: /hatli/privacy/
 
 # Hatli: Privacy Policy
 
-**Last updated: December 4, 2026**
+**Last updated: December 5, 2026**
 
 Hatli is an email app for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Hatli.
@@ -82,7 +82,7 @@ Settings ▸ Storage shows how much space each part takes and opens the folder.
   choose for an account or a group, or for a signature (a company's logo, `signatures`), is saved as Hatli's own small
   copy, without anything else the file held. A signature's pictures go inside the messages it is under.
 - **Settings**: your appearance, accessibility, mail, privacy and AI agent choices, the senders whose pictures you
-  allowed, and the window's layout. Your two custom themes are files of their own.
+  allowed, the senders you blocked, and the window's layout. Your two custom themes are files of their own.
 - **Company logos**, if you turn them on (see *Company logos*): the icons of the websites Hatli asked, as Hatli's
   own small copies (`logos`), each kept for 30 days.
 - **Logs**, only when something goes wrong: warnings and errors with their technical details, which can include the

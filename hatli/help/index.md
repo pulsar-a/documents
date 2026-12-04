@@ -14,6 +14,7 @@ How to set up Hatli and use it. The same articles are in the app: **⋯ ▸ Help
 - [Calendar and invitations](calendar.md)
 - [Pictures in messages](pictures.md)
 - [Undo, Trash and Undo send](undo.md)
+- [Spam and blocked senders](spam.md)
 - [Your mail on this computer](offline.md)
 - [Connect an AI agent](agents.md)
 - [Keyboard and accessibility](keyboard-accessibility.md)
