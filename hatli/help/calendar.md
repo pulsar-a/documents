@@ -34,6 +34,9 @@ server too. Without it, events you add are kept on this computer only.
 
 In an event:
 
+- **Time zone**: for an event that starts or ends in a time zone of its own, like a flight from Berlin to New York.
+  Type a place to find a zone for its start and its end; Hatli says the event's time in your own zone under them, and
+  its details show both.
 - **Show as**: *Busy* or *Free*: whether the time shows as taken to people who share your calendar.
 - **Private**: only you see what it is; others who share this calendar see only that you are busy.
 - **Alert**: when to remind you, from the event's time to a week before; up to five. New events get 15 minutes before,
