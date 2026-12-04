@@ -4,43 +4,47 @@ permalink: /hatli/help/pictures/
 
 # Pictures in messages
 
-Many messages show pictures from the web. Senders can use them to tell when, and often where, you open a message, so
-Hatli blocks them until you choose. A message with pictures from the web says so above it: *Pictures from the web are
-blocked.*
+Many messages load their pictures from the web. Senders can use that to tell when, and often where, you open a
+message, so Hatli blocks these pictures until you choose. Such a message says above it: "Pictures from the web are
+blocked."
 
 ## Load the pictures
 
-- **Load pictures** loads them for the messages in that conversation, and remembers it: opening them again loads them
-  without asking.
-- **Always load from this sender** loads them now and in every message from that address.
+- **Load pictures** loads them for the messages in that conversation. Hatli remembers it: the next time you open the
+  conversation, they load without asking.
+- **Always load from this sender** loads them now, and in every message from that address.
 
 ## Senders you trust
 
-Settings ▸ Privacy, *Senders you trust*, lists the addresses whose pictures always load.
-Add one there (a whole email address), or with **Always load from this sender** in a message. Remove one, and its
-pictures wait for you again.
+Settings ▸ Privacy ▸ **Senders you trust** lists the addresses whose pictures always load.
+
+- To add a sender, type their whole email address there, or choose **Always load from this sender** in one of their
+  messages.
+- To stop trusting a sender, remove them from the list. Their pictures are blocked again until you choose.
 
 ## Tracking pictures
 
-Some pictures are there only to tell the sender you opened the message: tiny or hidden pictures, or ones at an address
-made for counting. Hatli finds them in the message itself, and says how many it blocked; point at the words to see them.
+Some pictures are there only to tell the sender that you opened the message: tiny or hidden pictures, or ones at an
+address made for counting. Hatli finds them and says how many it blocked; point at that line to see them.
 
-**Tracking pictures** in Settings ▸ Privacy chooses what happens to them:
+**Tracking pictures** in Settings ▸ Privacy sets what happens to them:
 
-- **Ask first** (the default): they load only when you choose **Load tracking pictures**, after the message's other
-  pictures.
-- **Load with other pictures**.
-- **Never load**.
+- **Ask first** (the default): they stay blocked when a message's other pictures load, until you choose
+  **Load tracking pictures**.
+- **Load with other pictures**: they load whenever the message's other pictures do.
+- **Never load**: they are always blocked.
 
 ## Privacy settings
 
-- **Pictures from the web**: *Ask first* (the default), *Only from senders I trust*, or *Always load*. With *Only
-  from senders I trust*, Hatli doesn't ask: a message from anyone else says in a quiet line that its pictures are
-  blocked, and offers only **Always load from this sender**.
-- **Fonts from the web**: off by default. When on, they load only for messages whose pictures you loaded.
-- **Company logos**: off by default. When on, Hatli shows a company's logo instead of its initials, asking the
-  company's own website for its icon: that website learns your IP address, though not which message you got. Personal
-  addresses (Gmail, Outlook…) are never asked about.
+Settings ▸ Privacy also has:
 
-When Hatli loads pictures, it fetches them itself, over an encrypted connection only, without cookies, and never from
+- **Pictures from the web**: **Ask first** (the default), **Only from senders I trust**, or **Always load**. With
+  **Only from senders I trust**, Hatli doesn't ask: a message from anyone else only says that its pictures are
+  blocked, and offers **Always load from this sender**.
+- **Fonts from the web**: off by default. When on, they load only for messages whose pictures you loaded.
+- **Company logos**: off by default. When on, Hatli shows a company's logo instead of its initials. It asks the
+  company's own website for the logo, so that website learns your IP address, though not which message you got.
+  Personal addresses (Gmail, Outlook and the like) are never looked up.
+
+Whenever Hatli loads pictures, it fetches them over an encrypted connection only, without cookies, and never from
 this computer or your local network.

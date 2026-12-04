@@ -4,54 +4,54 @@ permalink: /hatli/help/keyboard-accessibility/
 
 # Keyboard and accessibility
 
-Everything in Hatli can be done with the keyboard alone, and Hatli works with screen readers (Narrator, NVDA,
-VoiceOver, Orca) and with your system's contrast, text and motion settings.
+Everything in Hatli can be done with the keyboard alone. Hatli works with screen readers (Narrator, NVDA, VoiceOver,
+Orca) and follows your system's contrast, text and motion settings.
 
 ## Keyboard shortcuts
 
-Single letters act only when you aren't typing in a text field.
+Single letters work only when you aren't typing in a text field.
 
-| Action | Keys |
+| To | Press |
 | --- | --- |
-| Command palette: every command, every group, any message, Hatli Help | <kbd>Ctrl</kbd>+<kbd>K</kbd> |
-| New message | <kbd>Ctrl</kbd>+<kbd>N</kbd> or <kbd>C</kbd> |
-| Next or previous conversation | <kbd>J</kbd> <kbd>K</kbd> |
+| Open the command palette | <kbd>Ctrl</kbd>+<kbd>K</kbd> |
+| Write a new message | <kbd>Ctrl</kbd>+<kbd>N</kbd> or <kbd>C</kbd> |
+| Go to the next or previous conversation | <kbd>J</kbd> <kbd>K</kbd> |
 | Reply, reply all, forward | <kbd>R</kbd> <kbd>Shift</kbd>+<kbd>R</kbd> <kbd>F</kbd> |
-| Archive, delete (with Undo) | <kbd>E</kbd> <kbd>Del</kbd> |
-| Flag, pin, snooze until tomorrow, read or unread | <kbd>S</kbd> <kbd>P</kbd> <kbd>H</kbd> <kbd>U</kbd> |
+| Archive, delete (both with Undo) | <kbd>E</kbd> <kbd>Del</kbd> |
+| Flag, pin, snooze until tomorrow, mark as read or unread | <kbd>S</kbd> <kbd>P</kbd> <kbd>H</kbd> <kbd>U</kbd> |
 | Search | <kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>F</kbd> |
 | Send a message; save an event or a contact | <kbd>Ctrl</kbd>+<kbd>Enter</kbd> |
-| Move between the sidebar, the message list and the message | <kbd>F6</kbd> |
+| Move between the sidebar, the message list and the conversation | <kbd>F6</kbd> |
 | Move a mailbox up or down in the sidebar | <kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>Alt</kbd>+<kbd>↓</kbd> |
-| Refresh | <kbd>F5</kbd> |
-| Settings | <kbd>Ctrl</kbd>+<kbd>,</kbd> |
-| Hatli Help | <kbd>F1</kbd> |
+| Refresh (check for new mail) | <kbd>F5</kbd> |
+| Open Settings | <kbd>Ctrl</kbd>+<kbd>,</kbd> |
+| Open Hatli Help | <kbd>F1</kbd> |
 | Close a dialog, leave focus mode, clear the search | <kbd>Esc</kbd> |
 
-Settings ▸ Keyboard lists them all; ⋯ ▸ **Keyboard shortcuts** opens it.
+Settings ▸ Keyboard lists every shortcut; ⋯ ▸ Help ▸ **Keyboard shortcuts** opens it.
 
 ## Text, themes and fonts
 
-- <kbd>Ctrl</kbd>+<kbd>=</kbd> and <kbd>Ctrl</kbd>+<kbd>-</kbd> make the text larger or smaller, from 85 % to 200 %; <kbd>Ctrl</kbd>+<kbd>0</kbd> goes back to 100 %.
-- Settings ▸ Appearance has the themes (high contrast, dark or light, among them), the
-  fonts (Atkinson Hyperlegible and OpenDyslexic among them), a separate size for your mail's text, and how much room
-  the rows have.
-- On the *System* theme, Hatli turns to high contrast by itself when your system's high contrast is on.
+- <kbd>Ctrl</kbd>+<kbd>=</kbd> and <kbd>Ctrl</kbd>+<kbd>-</kbd> make the text larger or smaller, from 85 % to 200 %. <kbd>Ctrl</kbd>+<kbd>0</kbd> goes back to 100 %.
+- Settings ▸ Appearance has the themes (light, dark and high contrast among them), the
+  fonts (Atkinson Hyperlegible and OpenDyslexic among them), a separate size for the text of your mail, and how
+  much room the rows have.
+- With the System theme, Hatli switches to high contrast by itself when your system's high contrast is on.
 
 ## Motion, focus and announcements
 
 Settings ▸ Accessibility has:
 
-- **Motion**: *Reduced* turns off fading and sliding animations. *System* follows your system's setting.
-- **Underline links**: makes links easy to spot without relying on color (on by default).
-- **Always show the focus ring**: also after mouse clicks, not just when you use the keyboard.
-- **Announce actions**: briefly shows messages like "Archived" or "Sent" and reads them to screen readers.
+- **Motion**: **Reduced** turns off fading and sliding animations. **System** follows your system's setting.
+- **Underline links**: makes links easy to spot without relying on color. On by default.
+- **Always show the focus ring**: shows it after mouse clicks too, not only when you use the keyboard.
+- **Announce actions**: briefly shows messages like "Archived" or "Sent", and reads them to screen readers.
 
 ## Screen readers
 
-The sidebar, the message list and the conversation are named parts of the window, and <kbd>F6</kbd> moves between them. A
-message in the list is read as one sentence, its state first. Every button, field and menu item has a name, in all of
-Hatli's languages.
+- The sidebar, the message list and the conversation are named parts of the window. <kbd>F6</kbd> moves between them.
+- A message in the list is read as one sentence, its state (such as unread) first.
+- Every button, field and menu item has a name, in all of Hatli's languages.
 
 The [accessibility statement](https://pulsar-a.github.io/documents/hatli/accessibility/) lists everything Hatli does
 for accessibility, and what doesn't work yet.

@@ -4,18 +4,24 @@ permalink: /hatli/help/search/
 
 # Search
 
-Type in **Search mail** at the top of the window (<kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>F</kbd>). Hatli searches the mail kept on this computer,
-so it's quick and works offline.
+Type in **Search mail** at the top of the window; <kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>F</kbd> takes you there. Hatli searches the mail kept
+on this computer, so it's quick and works offline.
 
 ## Words
 
-Plain words look in the subject, the sender's name and address, the first lines of the message, and the names of its
-attachments. Every word must match; capitals and accents don't matter.
+Hatli looks for your words in the subject, the sender's name and address, the first lines of the message, and the
+names of its attachments. A message must have every word. Capitals and accents don't matter.
 
-- `"launch plan"`: the words together, in that order.
-- `-word`: messages without it. A `-` works before the search words below too: `-is:read`.
+| Type | To find |
+| --- | --- |
+| `launch plan` | messages with both words |
+| `"launch plan"` | the words together, in that order |
+| `-plan` | messages without the word |
 
 ## Search words
+
+A search word looks in one part of a message, or for one kind of message. Use several together, and with plain
+words: `from:anna has:attachment invoice`.
 
 | Search word | Finds |
 | --- | --- |
@@ -27,20 +33,23 @@ attachments. Every word must match; capitals and accents don't matter.
 | `is:unread`, `is:read` | unread or read messages |
 | `is:flagged`, `is:pinned` | flagged or pinned messages |
 | `category:newsletters` | a category: `primary`, `people`, `updates`, `newsletters` or `receipts` |
-| `in:sent` | messages in a folder of every account searched: `inbox`, `sent`, `drafts`, `archive`, `spam` or `trash`, whichever mailbox is shown; `-in:trash` leaves it out |
+| `in:sent` | messages in that folder, in every account |
 | `after:2026-11-01` | messages from that day on |
 | `before:2026-11-01` | messages before that day |
 
-`after:` and `before:` also take a month (`2026-11`) or a year (`2026`). A value with spaces goes in quotes:
-`from:"Anna Lee"`. A search word Hatli doesn't know is searched as an ordinary word.
+- `in:` takes `inbox`, `sent`, `drafts`, `archive`, `spam` or `trash`, and looks there whichever mailbox is shown.
+- A `-` before a search word leaves those messages out: `-is:read`, `-in:trash`.
+- `after:` and `before:` also take a month (`2026-11`) or a year (`2026`).
+- A value with spaces goes in quotes: `from:"Anna Lee"`.
+- A search word Hatli doesn't know is searched as an ordinary word.
 
 ## Search filters
 
 The filter button beside the search box narrows the list and the search at once:
 
-- **Search in**: *This mailbox*, *All mail in this group* or *All accounts*.
-- **Account**, **From**, **Date** (*Today*, *Last 7 days*, *Last 30 days*, *This year*).
-- **Only**: *Unread*, *Flagged*, *Attachments*.
+- **Search in**: This mailbox, All mail in this group, or All accounts.
+- **Account**, **From** and **Date** (Today, Last 7 days, Last 30 days, This year).
+- **Only**: Unread, Flagged, Attachments.
 
 **Clear filters** takes them all off.
 
