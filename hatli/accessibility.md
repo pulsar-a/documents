@@ -87,7 +87,7 @@ Everything in Hatli can be done without a mouse. Single letters act only when yo
 | Close the palette or a dialog, leave focus mode, clear the search | Esc |
 | Quit | Ctrl+Q |
 
-⋯ ▸ **Keyboard shortcuts** (on a Mac, in the menu bar) lists them, and Settings ▸ Accessibility ▸ *Keys* too.
+⋯ ▸ **Keyboard shortcuts** (on a Mac, in the menu bar) opens Settings ▸ **Keyboard**, which lists them all.
 
 **Nothing only by drag.** Every drag has a command: *Move to…* for messages, *Move up* and *Move down* for accounts and
 groups, and moving an account to another group in Settings.
