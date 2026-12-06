@@ -56,7 +56,8 @@ Nothing in Hatli is told only by color:
 - Unread messages are bold as well as marked.
 - Flagged, pinned and snoozed messages have icons and names.
 - Links are underlined (Settings ▸ Accessibility ▸ *Underline links*, on by default).
-- Errors say what is wrong in words.
+- Errors say what is wrong in words. When something stops Send or Save, such as a wrong address, the keyboard goes to
+  that field, and a screen reader says the error every time.
 
 ## Less motion
 
