@@ -14,8 +14,9 @@ Hatli aims to meet the [Web Content Accessibility Guidelines (WCAG) 2.2](https:/
 where they apply to a desktop app. Much of it is checked by Hatli's automated tests before every release (see
 [How it is checked](#how-it-is-checked)).
 
-The settings below are in **Settings** (Ctrl+,): *Appearance* for themes, text size and fonts, *Accessibility* for
-motion, links, the focus ring and announcements. The search box at the top of Settings finds any setting by its words.
+The settings below are in **Settings** (Ctrl+,): *Accessibility* has text size, contrast, message colors, motion,
+keyboard, links, confirmations and announcements; *Appearance* has the themes and fonts. The search box at the top of
+Settings finds any setting by its words.
 
 Shortcuts are written for Windows and Linux; on a Mac, use ⌘ for Ctrl.
 

@@ -38,12 +38,13 @@ Settings ▸ Keyboard lists every shortcut; ⋯ ▸ Help ▸ **Keyboard shortcut
 
 - On Windows and Linux, Hatli starts from your system's text size. <kbd>Ctrl</kbd>+<kbd>=</kbd> and <kbd>Ctrl</kbd>+<kbd>-</kbd> make the text larger or
   smaller from there, up to 200 %. <kbd>Ctrl</kbd>+<kbd>0</kbd> goes back to the system's size. To leave the system's size out, turn off
-  **Start from the system's text size** in Settings ▸ Appearance.
+  **Start from the system's text size** in Settings ▸ Accessibility or Settings ▸
+  Appearance.
 - Settings ▸ Appearance has the themes (light, dark and high contrast among them), the
   fonts (Atkinson Hyperlegible and OpenDyslexic among them), a separate size for the text of your mail, and how
   much room the rows have.
 - Hatli switches to high contrast by itself when your system's high contrast is on, whatever theme you chose. To keep
-  your theme, turn off **Use high contrast when the system does** in Settings ▸ Appearance.
+  your theme, turn off **Use high contrast when the system does** in Settings ▸ Accessibility or Settings ▸ Appearance.
 
 ## Message colors
 
