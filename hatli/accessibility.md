@@ -97,6 +97,9 @@ Everything in Hatli can be done without a mouse. Single letters work on the mess
 **Nothing only by drag.** Every drag has a command: *Move to…* for messages, *Move up* and *Move down* for accounts and
 groups, and moving an account to another group in Settings.
 
+**Names you can see.** A button that shows only an icon shows its name and shortcut when the keyboard reaches it, as
+when the pointer rests on it; Esc hides it.
+
 **Visible focus.** The keyboard focus always has a 2-pixel ring. Settings ▸ Accessibility ▸ *Always show the focus
 ring* shows it after mouse clicks too.
 
