@@ -31,9 +31,9 @@ Shortcuts are written for Windows and Linux; on a Mac, use ⌘ for Ctrl.
   theme's colors in high contrast, the sender's otherwise), *As sent* or *My theme's*. In a conversation, ⋯ ▸ *My
   theme's colors* or *Original colors* chooses for its messages.
 - **Your system's contrast settings.** Hatli switches to high contrast by itself when your system's is on, whatever
-  theme you chose: the light one for a light contrast theme (such as Windows' *Desert*), the dark one otherwise. To keep
-  your theme, turn off *Use high contrast when the system does* in Settings ▸ Appearance. On a Mac, *Increase
-  contrast* does the same.
+  theme you chose: the light one for a light contrast theme, the dark one otherwise. On Windows it takes your contrast
+  theme's own colors (such as *Desert* or *Night sky*). To keep your theme, turn off *Use high contrast when the
+  system does* in Settings ▸ Appearance. On a Mac, *Increase contrast* does the same.
 - **Readable colors.** Text has a contrast of at least 4.5:1 with its background, and the focus ring and Hatli's
   borders and states at least 3:1, in every theme and with every accent color.
 - **Bigger text.** On Windows and Linux, Hatli starts from your system's text size (Windows' *Text size*, GNOME's
