@@ -24,6 +24,9 @@ and <kbd>Enter</kbd> still work.
 | Flag, pin, snooze until tomorrow, mark as read or unread | <kbd>S</kbd> <kbd>P</kbd> <kbd>H</kbd> <kbd>U</kbd> |
 | Search | <kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>F</kbd> |
 | Send a message; save an event or a contact | <kbd>Ctrl</kbd>+<kbd>Enter</kbd> |
+| Bold, italic, underline in a message you write | <kbd>Ctrl</kbd>+<kbd>B</kbd> <kbd>Ctrl</kbd>+<kbd>I</kbd> <kbd>Ctrl</kbd>+<kbd>U</kbd> |
+| Add a link in a message you write | <kbd>Ctrl</kbd>+<kbd>K</kbd> |
+| Hear the formatting where you are in a message you write | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> |
 | Move between the sidebar, the list, what is open beside it and a confirmation's **Undo** | <kbd>F6</kbd> |
 | Move a mailbox up or down in the sidebar | <kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>Alt</kbd>+<kbd>↓</kbd> |
 | Refresh (check for new mail) | <kbd>F5</kbd> |
@@ -73,6 +76,7 @@ Settings ▸ Accessibility has:
 - A message in the list is read as one sentence, its state (such as unread) first.
 - An event is read with its day and time, title, place, your answer and its calendar.
 - A reminder is read out when it comes.
+- In a message you write, turning formatting on or off is read out. A file you attach is read with its size.
 - In the sidebar, an account or a heading is read as expanded or collapsed. <kbd>→</kbd> and <kbd>←</kbd> expand and collapse it. A
   mailbox is read with its unread count, or with its problem, such as a password needed.
 - Every button, field and menu item has a name, in all of Hatli's languages.

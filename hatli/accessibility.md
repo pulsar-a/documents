@@ -88,6 +88,8 @@ Everything in Hatli can be done without a mouse. Single letters work on the mess
 | Search | / or Ctrl+F |
 | Send (in a message or the quick reply); save an event or a contact | Ctrl+Enter |
 | On an address you are writing to: move between To, Cc and Bcc; change it; remove it | ←, Enter, Delete |
+| In a message you write: bold, italic, underline, link | Ctrl+B, Ctrl+I, Ctrl+U, Ctrl+K |
+| In a message you write: hear the formatting where you are | Ctrl+Shift+I |
 | Go to the account group at that place | Ctrl+1 to Ctrl+9 |
 | Mail, Contacts, Calendar | Ctrl+Shift+1, 2, 3 |
 | Show or hide the sidebar | Ctrl+B |
@@ -138,6 +140,8 @@ built, not just its text:
 - **A reminder** is read out when it comes, and Ctrl+Shift+M takes you to it. Its taskbar button flashes (on a Mac,
   the Dock icon bounces).
 - **A message's own text**, its links and its tables are read as a document, inside the conversation.
+- **Writing**: turning formatting on or off is read out (*Bold on*, *Link added*), and a file you attach is read with
+  its size.
 - **Headings** have their level, and lists their items. In a conversation each message is a heading, with its
   sender; its date is read in full, and everyone it went to, not only the names that fit on its line.
 - **What happens** without moving the focus is read out: *Archived* (with the key that undoes it), *Sent*, *12
