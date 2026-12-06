@@ -2,7 +2,7 @@
 permalink: /hatli/help/spam/
 ---
 
-# Spam and blocked senders
+# Spam, blocking and unsubscribing
 
 ## Move to spam
 
@@ -26,3 +26,19 @@ unblock sender** (or **domain**).
 
 Settings ▸ Mail ▸ **Blocked senders** lists everyone you blocked. Add an address or a domain
 (`@example.com`) there, or remove one.
+
+## Unsubscribe
+
+When a newsletter says how to leave its list, **Unsubscribe** shows beside its sender at the top of the message (also
+in **⋯**). Hatli asks first and says where it goes:
+
+- **By email**: Hatli sends a short email to the list's address from your account. With [Undo send](undo.md#undo-send)
+  on, **Undo** in its toast takes it back.
+- **In your browser**: Hatli opens the list's page, where you finish unsubscribing.
+
+The button then says **Unsubscribed**. If the list's mail still comes more than three days later, its message says
+when you unsubscribed and offers **Move to spam and block sender**.
+
+Unsubscribe isn't offered in **Spam** or **Trash**.
+
+To hide the button, turn off Settings ▸ Mail ▸ **Show Unsubscribe in newsletters**.
