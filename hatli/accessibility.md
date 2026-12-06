@@ -4,7 +4,7 @@ permalink: /hatli/accessibility/
 
 # Hatli: Accessibility
 
-**Last updated: December 4, 2026**
+**Last updated: December 5, 2026**
 
 Hatli should work for everyone: whether you read and write your mail with a mouse, only the keyboard, a switch, your
 voice or a screen reader; whether you need more contrast, larger text or less motion. This page lists what Hatli does
@@ -26,8 +26,9 @@ Shortcuts are written for Windows and Linux; on a Mac, use ⌘ for Ctrl.
   accent colors. You can choose which theme your system's light and dark each show, and make two themes of your own
   from any of them.
 - **High contrast, dark or light**, at a contrast of 7:1 or more.
-- **Your system's contrast settings.** On *System*, Hatli switches to high contrast by itself when your system's is
-  on: the light one for a light contrast theme (such as Windows' *Desert*), the dark one otherwise. On Windows it also
+- **Your system's contrast settings.** Hatli switches to high contrast by itself when your system's is on, whatever
+  theme you chose: the light one for a light contrast theme (such as Windows' *Desert*), the dark one otherwise. To keep
+  your theme, turn off *Use high contrast when the system does* in Settings ▸ Appearance. On Windows it also
   takes the colors of your contrast theme. On a Mac, *Increase contrast* does the same.
 - **Readable colors.** Text has a contrast of at least 4.5:1 with its background, and the focus ring, borders and
   states at least 3:1, in every theme and with every accent color.
@@ -61,7 +62,7 @@ Settings ▸ Accessibility ▸ Motion: *System* (the default) follows your syste
 
 ## Keyboard
 
-Everything in Hatli can be done without a mouse. Single letters act only when you aren't typing in a text field.
+Everything in Hatli can be done without a mouse. Single letters work on the message list and in a conversation, when you aren't typing in a text field, and can be turned off in Settings ▸ Keyboard (*Single-letter shortcuts*): the keys with Ctrl, Delete and Enter still work.
 
 | Action | Shortcut |
 |---|---|

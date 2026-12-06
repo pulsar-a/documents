@@ -47,6 +47,9 @@ Where an event is saved depends on **Edit calendar** in the account's settings:
   message. Google and Outlook show the formatting; other calendar apps show at least the text.
 - **Show as**: **Busy** or **Free**, which is whether the time looks taken to people who share your calendar.
 - **Private**: only you see what the event is. Others who share the calendar see only that you are busy.
+- **Meeting link**: a link to a Zoom, Google Meet, Teams or other online meeting, for **Join** in the event's
+  details. Google Calendar and Outlook keep only the meetings they make, so there the link goes in **Where**, or at the
+  top of the notes when **Where** is filled in. Their own meetings show here and can't be changed in Hatli.
 - **Alert**: when to remind you, from the event's time to a week before. An event can have up to five. New events
   get one 15 minutes before, and all-day events none: to change that, set
   Settings ▸ Notifications ▸ **Alert for new events**.

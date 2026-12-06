@@ -9,7 +9,9 @@ Orca) and follows your system's contrast, text and motion settings.
 
 ## Keyboard shortcuts
 
-Single letters work only when you aren't typing in a text field.
+Single letters work on the message list and in a conversation, when you aren't typing in a text field. If you dictate,
+turn off **Single-letter shortcuts** in Settings ▸ Keyboard: the keys with <kbd>Ctrl</kbd>, <kbd>Del</kbd>
+and <kbd>Enter</kbd> still work.
 
 | To | Press |
 | --- | --- |
@@ -36,7 +38,8 @@ Settings ▸ Keyboard lists every shortcut; ⋯ ▸ Help ▸ **Keyboard shortcut
 - Settings ▸ Appearance has the themes (light, dark and high contrast among them), the
   fonts (Atkinson Hyperlegible and OpenDyslexic among them), a separate size for the text of your mail, and how
   much room the rows have.
-- With the System theme, Hatli switches to high contrast by itself when your system's high contrast is on.
+- Hatli switches to high contrast by itself when your system's high contrast is on, whatever theme you chose. To keep
+  your theme, turn off **Use high contrast when the system does** in Settings ▸ Appearance.
 
 ## Motion, focus and announcements
 
