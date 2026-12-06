@@ -5,7 +5,7 @@ permalink: /hatli/help/keyboard-accessibility/
 # Keyboard and accessibility
 
 Everything in Hatli can be done with the keyboard alone. Hatli works with screen readers (Narrator, NVDA, VoiceOver,
-Orca) and follows your system's contrast, text and motion settings.
+Orca) and follows your system's contrast and motion settings.
 
 ## Keyboard shortcuts
 
@@ -51,7 +51,7 @@ Settings ▸ Accessibility has:
   shows them still, as **Reduced** motion does.
 - **Underline links**: makes links easy to spot without relying on color. On by default.
 - **Always show the focus ring**: shows it after mouse clicks too, not only when you use the keyboard.
-- **Announce actions**: briefly shows messages like "Archived" or "Sent", and reads them to screen readers.
+- **Announce actions**: reads messages like "Archived" or "Sent" to screen readers.
 
 ## Screen readers
 

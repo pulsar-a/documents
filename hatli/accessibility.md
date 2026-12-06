@@ -25,13 +25,13 @@ Shortcuts are written for Windows and Linux; on a Mac, use ⌘ for Ctrl.
   *Light*, *Sand*, *Aurora*, *Dark*, *Charcoal*, *Midnight*, *High contrast* or *High contrast light*, and one of nine
   accent colors. You can choose which theme your system's light and dark each show, and make two themes of your own
   from any of them.
-- **High contrast, dark or light**, at a contrast of 7:1 or more.
+- **High contrast, dark or light**, with text at a contrast of 7:1 or more.
 - **Your system's contrast settings.** Hatli switches to high contrast by itself when your system's is on, whatever
   theme you chose: the light one for a light contrast theme (such as Windows' *Desert*), the dark one otherwise. To keep
-  your theme, turn off *Use high contrast when the system does* in Settings ▸ Appearance. On Windows it also
-  takes the colors of your contrast theme. On a Mac, *Increase contrast* does the same.
-- **Readable colors.** Text has a contrast of at least 4.5:1 with its background, and the focus ring, borders and
-  states at least 3:1, in every theme and with every accent color.
+  your theme, turn off *Use high contrast when the system does* in Settings ▸ Appearance. On a Mac, *Increase
+  contrast* does the same.
+- **Readable colors.** Text has a contrast of at least 4.5:1 with its background, and the focus ring and Hatli's
+  borders and states at least 3:1, in every theme and with every accent color.
 - **Bigger text.** Ctrl+= and Ctrl+- make the text larger or smaller, from 85 % to 200 % (Ctrl+0 goes back to 100 %).
   The whole window grows with it, and the panes give way rather than squeeze: even a narrow window still works. The
   text of messages has a size of its own in Settings ▸ Appearance, also from 85 % to 200 %.
@@ -53,15 +53,15 @@ Nothing in Hatli is told only by color:
 
 ## Less motion
 
-Hatli's motion is short and only shows where a change came from: nothing blinks, nothing loops, and nothing moves while
-you read.
+Hatli's motion is short and only shows where a change came from: nothing blinks, and nothing moves while you read.
+Only a spinner or a line that shows something is loading keeps moving, until it is done.
 
 Animated pictures in messages (GIFs) play for about five seconds, then stop. Settings ▸ Accessibility ▸ *Animated
 pictures* can keep them playing, or show them still.
 
 Settings ▸ Accessibility ▸ Motion: *System* (the default) follows your system: Windows' *Animation effects*, macOS's
 *Reduce motion*, GNOME's animations. *Reduced* turns off every fade and slide in Hatli, its standard controls included,
-and shows animated pictures still; *Full* keeps the fades and slides.
+holds the loading spinners still and shows animated pictures still; *Full* keeps the fades and slides.
 
 ## Keyboard
 
@@ -106,8 +106,9 @@ name contains the words it shows, so voice control (Voice Access, Voice Control,
 **No time limits.** Nothing you have to do in Hatli is timed. Confirmations such as *Archived* show *Undo* for six
 seconds, or as long as Windows shows its notifications if that's longer, and while the pointer or the keyboard is on
 them; Settings ▸ Accessibility ▸ *Show confirmations for* keeps them longer, or until you close them. F6 reaches their
-*Undo*, and Ctrl+Z undoes the last action after its confirmation has gone. Every action that removes something can be
-undone, and *Undo send* gives you time to take back a message after pressing Send (Settings ▸ Mail).
+*Undo*, and Ctrl+Z undoes the last action after its confirmation has gone. Deleting, archiving or moving mail, and
+deleting a contact or an event, can be undone; deleting mail forever and removing an account can't, and always ask
+first. *Undo send* gives you time to take back a message after pressing Send (Settings ▸ Mail).
 
 ## Screen readers
 
@@ -138,6 +139,9 @@ These are known gaps. They're being worked on, and this page changes when each i
   tests check what they are told, but a full session with each is still to come. On Linux, how much reaches Orca
   depends on your desktop and hasn't been measured yet.
 - **Voice Control on the Mac** hasn't been tried through a whole session yet.
+- **The contrast of standard controls' own parts** (switches, check boxes, sliders, scroll bars) and of the thinnest
+  lines isn't checked by the tests yet.
+- **Your system's text size** isn't followed yet: use Ctrl+= and Ctrl+- in Hatli.
 - **HTML mail is shown as its sender designed it**, colors included; it isn't yet recolored by your theme or by high
   contrast. *Prefer plain text* (Settings ▸ Mail) shows the plain version where a message has one.
 
