@@ -47,6 +47,8 @@ Settings ▸ Keyboard lists every shortcut; ⋯ ▸ Help ▸ **Keyboard shortcut
 Settings ▸ Accessibility has:
 
 - **Motion**: **Reduced** turns off fading and sliding animations. **System** follows your system's setting.
+- **Animated pictures**: **Play briefly** stops animated pictures in messages after about 5 seconds. **Don't play**
+  shows them still, as **Reduced** motion does.
 - **Underline links**: makes links easy to spot without relying on color. On by default.
 - **Always show the focus ring**: shows it after mouse clicks too, not only when you use the keyboard.
 - **Announce actions**: briefly shows messages like "Archived" or "Sent", and reads them to screen readers.

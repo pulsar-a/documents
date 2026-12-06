@@ -56,9 +56,12 @@ Nothing in Hatli is told only by color:
 Hatli's motion is short and only shows where a change came from: nothing blinks, nothing loops, and nothing moves while
 you read.
 
+Animated pictures in messages (GIFs) play for about five seconds, then stop. Settings ▸ Accessibility ▸ *Animated
+pictures* can keep them playing, or show them still.
+
 Settings ▸ Accessibility ▸ Motion: *System* (the default) follows your system: Windows' *Animation effects*, macOS's
-*Reduce motion*, GNOME's animations. *Reduced* turns off every fade and slide in Hatli, its standard controls included;
-*Full* keeps them.
+*Reduce motion*, GNOME's animations. *Reduced* turns off every fade and slide in Hatli, its standard controls included,
+and shows animated pictures still; *Full* keeps the fades and slides.
 
 ## Keyboard
 
