@@ -20,10 +20,11 @@ and <kbd>Enter</kbd> still work.
 | Go to the next or previous conversation | <kbd>J</kbd> <kbd>K</kbd> |
 | Reply, reply all, forward | <kbd>R</kbd> <kbd>Shift</kbd>+<kbd>R</kbd> <kbd>F</kbd> |
 | Archive, delete (both with Undo) | <kbd>E</kbd> <kbd>Del</kbd> |
+| Undo the last action | <kbd>Ctrl</kbd>+<kbd>Z</kbd> |
 | Flag, pin, snooze until tomorrow, mark as read or unread | <kbd>S</kbd> <kbd>P</kbd> <kbd>H</kbd> <kbd>U</kbd> |
 | Search | <kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>F</kbd> |
 | Send a message; save an event or a contact | <kbd>Ctrl</kbd>+<kbd>Enter</kbd> |
-| Move between the sidebar, the message list and the conversation | <kbd>F6</kbd> |
+| Move between the sidebar, the message list, the conversation and a confirmation's **Undo** | <kbd>F6</kbd> |
 | Move a mailbox up or down in the sidebar | <kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>Alt</kbd>+<kbd>↓</kbd> |
 | Refresh (check for new mail) | <kbd>F5</kbd> |
 | Open Settings | <kbd>Ctrl</kbd>+<kbd>,</kbd> |

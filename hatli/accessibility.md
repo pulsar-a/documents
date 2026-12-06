@@ -4,7 +4,7 @@ permalink: /hatli/accessibility/
 
 # Hatli: Accessibility
 
-**Last updated: December 5, 2026**
+**Last updated: December 6, 2026**
 
 Hatli should work for everyone: whether you read and write your mail with a mouse, only the keyboard, a switch, your
 voice or a screen reader; whether you need more contrast, larger text or less motion. This page lists what Hatli does
@@ -73,6 +73,7 @@ Everything in Hatli can be done without a mouse. Single letters work on the mess
 | New message | Ctrl+N or C |
 | Reply, reply all, forward | R, Shift+R, F |
 | Archive, delete (with Undo) | E, Delete |
+| Undo the last action | Ctrl+Z |
 | Flag, pin, snooze until tomorrow, read or unread | S, P, H, U |
 | Search | / or Ctrl+F |
 | Send (in a message or the quick reply); save an event or a contact | Ctrl+Enter |
@@ -99,9 +100,11 @@ ring* shows it after mouse clicks too.
 **Easy to hit and to name.** Every button and box you can click is at least 24 × 24 pixels, most 36. Every control's
 name contains the words it shows, so voice control (Voice Access, Voice Control, Dragon) finds it by what you see.
 
-**No time limits.** Nothing you have to do in Hatli is timed. Messages such as *Archived* stay for six seconds with
-*Undo* and can be dismissed; every action that removes something can be undone, and *Undo send* gives you time to
-take back a message after pressing Send (Settings ▸ Mail).
+**No time limits.** Nothing you have to do in Hatli is timed. Confirmations such as *Archived* show *Undo* for six
+seconds, or as long as Windows shows its notifications if that's longer, and while the pointer or the keyboard is on
+them; Settings ▸ Accessibility ▸ *Show confirmations for* keeps them longer, or until you close them. F6 reaches their
+*Undo*, and Ctrl+Z undoes the last action after its confirmation has gone. Every action that removes something can be
+undone, and *Undo send* gives you time to take back a message after pressing Send (Settings ▸ Mail).
 
 ## Screen readers
 

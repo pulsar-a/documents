@@ -9,9 +9,14 @@ Almost everything that takes a message away can be undone.
 ## Undo
 
 When you archive, delete or move a conversation, or mark it as spam, Hatli confirms it ("Archived", "Moved to Trash")
-and shows **Undo** for six seconds. Undo puts the messages back in the folders they came from.
+and shows **Undo**. Undo puts the messages back in the folders they came from.
 
-Only your latest action can be undone: a new action replaces the one before.
+The confirmation stays six seconds, or as long as Windows shows its notifications if that's longer, and while the
+pointer or the keyboard is on it. To keep it longer, or until you close it, choose
+Settings ▸ Accessibility ▸ **Show confirmations for**.
+
+Only your latest action can be undone: a new action replaces the one before. <kbd>Ctrl</kbd>+<kbd>Z</kbd> undoes it too, also after
+**Undo** has gone.
 
 ### If you missed Undo
 
