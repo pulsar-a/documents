@@ -25,7 +25,11 @@ Shortcuts are written for Windows and Linux; on a Mac, use ⌘ for Ctrl.
   *Light*, *Sand*, *Aurora*, *Dark*, *Charcoal*, *Midnight*, *High contrast* or *High contrast light*, and one of nine
   accent colors. You can choose which theme your system's light and dark each show, and make two themes of your own
   from any of them.
-- **High contrast, dark or light**, with text at a contrast of 7:1 or more.
+- **High contrast, dark or light**, with text at a contrast of 7:1 or more. HTML mail is shown in the theme's colors
+  there too: every color of its own is taken out, its pictures and layout stay.
+- **Mail in your colors.** Settings ▸ Mail ▸ *Message colors* (also in Settings ▸ Accessibility): *Automatic* (your
+  theme's colors in high contrast, the sender's otherwise), *As sent* or *My theme's*. In a conversation, ⋯ ▸ *My
+  theme's colors* or *Original colors* chooses for its messages.
 - **Your system's contrast settings.** Hatli switches to high contrast by itself when your system's is on, whatever
   theme you chose: the light one for a light contrast theme (such as Windows' *Desert*), the dark one otherwise. To keep
   your theme, turn off *Use high contrast when the system does* in Settings ▸ Appearance. On a Mac, *Increase
@@ -153,8 +157,6 @@ These are known gaps. They're being worked on, and this page changes when each i
 - **The contrast of standard controls' own parts** (switches, check boxes, sliders, scroll bars) and of the thinnest
   lines isn't checked by the tests yet.
 - **Your system's text size** isn't followed yet: use Ctrl+= and Ctrl+- in Hatli.
-- **HTML mail is shown as its sender designed it**, colors included; it isn't yet recolored by your theme or by high
-  contrast. *Prefer plain text* (Settings ▸ Mail) shows the plain version where a message has one.
 
 ## How it is checked
 

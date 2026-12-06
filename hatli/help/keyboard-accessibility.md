@@ -43,6 +43,15 @@ Settings ▸ Keyboard lists every shortcut; ⋯ ▸ Help ▸ **Keyboard shortcut
 - Hatli switches to high contrast by itself when your system's high contrast is on, whatever theme you chose. To keep
   your theme, turn off **Use high contrast when the system does** in Settings ▸ Appearance.
 
+## Message colors
+
+- **Message colors**, in Settings ▸ Mail or Settings ▸ Accessibility: **Automatic** shows HTML
+  mail in your theme's colors in a high-contrast theme, and in its sender's colors in any other. **As sent** and
+  **My theme's** choose one for every message.
+- In a conversation, ⋯ ▸ **My theme's colors** or **Original colors** chooses for its messages. Hatli remembers it for
+  them.
+- In your theme's colors, a message keeps its pictures and its layout. Its background pictures don't load.
+
 ## Motion, focus and announcements
 
 Settings ▸ Accessibility has:
