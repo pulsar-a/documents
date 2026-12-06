@@ -55,6 +55,7 @@ Settings ▸ Accessibility has:
 
 - The sidebar, the list and what is open beside it (a conversation, a contact, the calendar's agenda) are named parts of the window. <kbd>F6</kbd> moves between them.
 - A message in the list is read as one sentence, its state (such as unread) first.
+- An event is read with its day and time, title, place, your answer and its calendar.
 - Every button, field and menu item has a name, in all of Hatli's languages.
 
 The [accessibility statement](https://pulsar-a.github.io/documents/hatli/accessibility/) lists everything Hatli does

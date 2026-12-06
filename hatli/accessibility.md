@@ -115,6 +115,8 @@ built, not just its text:
   regions, and F6 moves between them.
 - **A message in the list** is read as one sentence, its state first: *Unread, flagged. Timur Ganiev. Launch plan… 3
   messages.*
+- **An event** is read with its day and time, title, place, your answer to it and its calendar; its tooltip shows
+  the same. Today's day is read as *Today* first.
 - **A message's own text**, its links and its tables are read as a document, inside the conversation.
 - **Headings** have their level, and lists their items.
 - **What happens** without moving the focus is read out: *Archived*, *Sent*, *12 results*, *Showing Work*, and errors
