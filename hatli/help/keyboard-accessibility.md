@@ -43,6 +43,8 @@ Settings ▸ Keyboard lists every shortcut; ⋯ ▸ Help ▸ **Keyboard shortcut
   smaller from there, up to 200 %. <kbd>Ctrl</kbd>+<kbd>0</kbd> goes back to the system's size. To leave the system's size out, turn off
   **Start from the system's text size** in Settings ▸ Accessibility or Settings ▸
   Appearance.
+- In a message's text, <kbd>Ctrl</kbd>+<kbd>=</kbd>, <kbd>Ctrl</kbd>+<kbd>-</kbd> and Ctrl with the mouse wheel change the size of messages' text only,
+  and <kbd>Ctrl</kbd>+<kbd>0</kbd> sets it back to 100 %. The message's ⋯ menu has **Larger message text** and **Smaller message text**.
 - Settings ▸ Appearance has the themes (light, dark and high contrast among them), the
   fonts (Atkinson Hyperlegible and OpenDyslexic among them), a separate size for the text of your mail, and how
   much room the rows have.

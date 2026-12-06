@@ -40,8 +40,10 @@ Shortcuts are written for Windows and Linux; on a Mac, use ⌘ for Ctrl.
 - **Bigger text.** On Windows and Linux, Hatli starts from your system's text size (Windows' *Text size*, GNOME's
   *Large text* and text scaling). Ctrl+= and Ctrl+- make the text larger or smaller from there, up to 200 % in all
   (Ctrl+0 goes back to the system's size). The whole window grows with it, and the panes give way rather than
-  squeeze: even a narrow window still works. The text of messages has a size of its own in Settings ▸ Appearance. To
-  leave the system's text size out, turn off *Start from the system's text size* there.
+  squeeze: even a narrow window still works. The text of messages has a size of its own in Settings ▸ Appearance: in a
+  message's text, Ctrl+=, Ctrl+- and Ctrl with the mouse wheel change it, Ctrl+0 sets it back to 100 %, and the
+  message's ⋯ menu has *Larger message text* and *Smaller message text*. To leave the system's text size out, turn off
+  *Start from the system's text size* there.
 - **Fonts.** Settings ▸ Appearance: Inter, Atkinson Hyperlegible, Literata, Andika, OpenDyslexic or any font installed
   on your computer, chosen apart for Hatli itself and for your mail.
 - **Density.** *Compact*, *Comfortable* or *Spacious*: how much room the rows and lists have.
@@ -99,6 +101,7 @@ Everything in Hatli can be done without a mouse. Single letters work on the mess
 | Expand / collapse an account or a heading in the sidebar | → / ← |
 | Refresh | F5 |
 | Text size larger / smaller / 100 % | Ctrl+= / Ctrl+- / Ctrl+0 |
+| Message text larger / smaller / 100 %, in a message's text | Ctrl+= or Ctrl and the mouse wheel / Ctrl+- / Ctrl+0 |
 | Settings | Ctrl+, |
 | Hatli Help | F1 (on a Mac, also ⌘?) |
 | Close the palette or a dialog, leave focus mode, clear the search | Esc |
