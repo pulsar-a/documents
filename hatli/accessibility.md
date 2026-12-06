@@ -36,9 +36,11 @@ Shortcuts are written for Windows and Linux; on a Mac, use ⌘ for Ctrl.
   contrast* does the same.
 - **Readable colors.** Text has a contrast of at least 4.5:1 with its background, and the focus ring and Hatli's
   borders and states at least 3:1, in every theme and with every accent color.
-- **Bigger text.** Ctrl+= and Ctrl+- make the text larger or smaller, from 85 % to 200 % (Ctrl+0 goes back to 100 %).
-  The whole window grows with it, and the panes give way rather than squeeze: even a narrow window still works. The
-  text of messages has a size of its own in Settings ▸ Appearance, also from 85 % to 200 %.
+- **Bigger text.** On Windows and Linux, Hatli starts from your system's text size (Windows' *Text size*, GNOME's
+  *Large text* and text scaling). Ctrl+= and Ctrl+- make the text larger or smaller from there, up to 200 % in all
+  (Ctrl+0 goes back to the system's size). The whole window grows with it, and the panes give way rather than
+  squeeze: even a narrow window still works. The text of messages has a size of its own in Settings ▸ Appearance. To
+  leave the system's text size out, turn off *Start from the system's text size* there.
 - **Fonts.** Settings ▸ Appearance: Inter, Atkinson Hyperlegible, Literata, Andika, OpenDyslexic or any font installed
   on your computer, chosen apart for Hatli itself and for your mail.
 - **Density.** *Compact*, *Comfortable* or *Spacious*: how much room the rows and lists have.
@@ -156,7 +158,6 @@ These are known gaps. They're being worked on, and this page changes when each i
 - **Voice Control on the Mac** hasn't been tried through a whole session yet.
 - **The contrast of standard controls' own parts** (switches, check boxes, sliders, scroll bars) and of the thinnest
   lines isn't checked by the tests yet.
-- **Your system's text size** isn't followed yet: use Ctrl+= and Ctrl+- in Hatli.
 
 ## How it is checked
 
