@@ -64,7 +64,8 @@ Nothing in Hatli is told only by color:
 ## Less motion
 
 Hatli's motion is short and only shows where a change came from: nothing blinks, and nothing moves while you read.
-Only a spinner or a line that shows something is loading keeps moving, until it is done.
+Only a spinner or a line that shows something is loading moves, and for ten seconds at most: a longer wait shows it
+still. Turning motion off stops it at once.
 
 Animated pictures in messages (GIFs) play for about five seconds, then stop. Settings ▸ Accessibility ▸ *Animated
 pictures* can keep them playing, or show them still. A picture that flashes more than three times a second is always
