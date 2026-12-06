@@ -76,7 +76,9 @@ who gets it, and send it yourself. The file leaves out the event's guests, so th
 ## Reminders
 
 When an event's alert comes due while Hatli is open, Hatli shows a reminder. In its **Reminders** window you can
-**Snooze** it for 5 minutes to an hour, **Dismiss** it, or **Join** an online meeting.
+**Snooze** it for 5 minutes to an hour, **Dismiss** it, or **Join** an online meeting. When one comes, Hatli's taskbar
+button flashes (on a Mac, its Dock icon bounces) and screen readers read it out. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> to go to your
+reminders.
 
 On Windows, reminders come as Windows' own notifications instead, with Snooze and Dismiss. To get Hatli's Reminders
 window, turn off **Show as Windows notifications**.

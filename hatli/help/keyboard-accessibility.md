@@ -27,6 +27,7 @@ and <kbd>Enter</kbd> still work.
 | Move between the sidebar, the list, what is open beside it and a confirmation's **Undo** | <kbd>F6</kbd> |
 | Move a mailbox up or down in the sidebar | <kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>Alt</kbd>+<kbd>↓</kbd> |
 | Refresh (check for new mail) | <kbd>F5</kbd> |
+| Go to your reminders | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> |
 | Open Settings | <kbd>Ctrl</kbd>+<kbd>,</kbd> |
 | Open Hatli Help | <kbd>F1</kbd> |
 | Close a dialog, leave focus mode, clear the search | <kbd>Esc</kbd> |
@@ -59,6 +60,9 @@ Settings ▸ Accessibility has:
 - The sidebar, the list and what is open beside it (a conversation, a contact, the calendar's agenda) are named parts of the window. <kbd>F6</kbd> moves between them.
 - A message in the list is read as one sentence, its state (such as unread) first.
 - An event is read with its day and time, title, place, your answer and its calendar.
+- A reminder is read out when it comes.
+- In the sidebar, an account or a heading is read as expanded or collapsed. <kbd>→</kbd> and <kbd>←</kbd> expand and collapse it. A
+  mailbox is read with its unread count, or with its problem, such as a password needed.
 - Every button, field and menu item has a name, in all of Hatli's languages.
 
 The [accessibility statement](https://pulsar-a.github.io/documents/hatli/accessibility/) lists everything Hatli does

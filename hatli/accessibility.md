@@ -85,6 +85,8 @@ Everything in Hatli can be done without a mouse. Single letters work on the mess
 | Mail, Contacts, Calendar | Ctrl+Shift+1, 2, 3 |
 | Show or hide the sidebar | Ctrl+B |
 | Focus mode | Ctrl+Shift+F |
+| Go to your reminders | Ctrl+Shift+M |
+| Expand / collapse an account or a heading in the sidebar | → / ← |
 | Refresh | F5 |
 | Text size larger / smaller / 100 % | Ctrl+= / Ctrl+- / Ctrl+0 |
 | Settings | Ctrl+, |
@@ -124,6 +126,10 @@ built, not just its text:
   messages.*
 - **An event** is read with its day and time, title, place, your answer to it and its calendar; its tooltip shows
   the same. Today's day is read as *Today* first.
+- **The sidebar** is read as a tree: an account or a heading is read as expanded or collapsed, and a mailbox with its
+  unread count, or its problem, such as a password needed.
+- **A reminder** is read out when it comes, and Ctrl+Shift+M takes you to it. Its taskbar button flashes (on a Mac,
+  the Dock icon bounces).
 - **A message's own text**, its links and its tables are read as a document, inside the conversation.
 - **Headings** have their level, and lists their items. In a conversation each message is a heading, with its
   sender; its date is read in full, and everyone it went to, not only the names that fit on its line.
