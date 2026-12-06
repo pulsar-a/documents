@@ -158,10 +158,11 @@ These are known gaps. They're being worked on, and this page changes when each i
 
 ## How it is checked
 
-Before every release, Hatli's automated tests check that every control has a name (in English and German) on every
-screen, the roles of lists, rows and their state, regions and headings, moving between the parts of the window with
-F6, what is announced, contrast in all eight themes with every accent color, targets of at least 24 pixels, names that
-contain their visible words, and no animation when motion is reduced. By hand, on each system, the published build is
+Before every release, Hatli's automated tests ask each control what a screen reader is told, and check that every
+control has a name (in English and German) on every screen, window, menu and pop-up, the roles of lists, rows and their
+state, regions and headings, moving between the parts of the window with F6, what is announced, contrast in all eight
+themes with every accent color, targets of at least 24 pixels, names that contain their visible words, that nothing
+works with the mouse only, and no animation when motion is reduced. By hand, on each system, the published build is
 used with the keyboard alone, the screen readers above, high contrast, grayscale, reduced motion and text at 200 %.
 
 ## Languages
