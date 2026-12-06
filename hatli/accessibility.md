@@ -67,7 +67,8 @@ Hatli's motion is short and only shows where a change came from: nothing blinks,
 Only a spinner or a line that shows something is loading keeps moving, until it is done.
 
 Animated pictures in messages (GIFs) play for about five seconds, then stop. Settings ▸ Accessibility ▸ *Animated
-pictures* can keep them playing, or show them still.
+pictures* can keep them playing, or show them still. A picture that flashes more than three times a second is always
+shown still, and the message says so.
 
 Settings ▸ Accessibility ▸ Motion: *System* (the default) follows your system: Windows' *Animation effects*, macOS's
 *Reduce motion*, GNOME's animations. *Reduced* turns off every fade and slide in Hatli, its standard controls included,
