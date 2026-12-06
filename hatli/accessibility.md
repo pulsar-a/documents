@@ -118,7 +118,8 @@ built, not just its text:
 - **An event** is read with its day and time, title, place, your answer to it and its calendar; its tooltip shows
   the same. Today's day is read as *Today* first.
 - **A message's own text**, its links and its tables are read as a document, inside the conversation.
-- **Headings** have their level, and lists their items.
+- **Headings** have their level, and lists their items. In a conversation each message is a heading, with its
+  sender; its date is read in full, and everyone it went to, not only the names that fit on its line.
 - **What happens** without moving the focus is read out: *Archived*, *Sent*, *12 results*, *Showing Work*, and errors
   when sending. Settings ▸ Accessibility ▸ *Announce actions* (on by default) turns this on and off.
 - **Who a message is from**: the address is always shown and read beside the sender's name, and where a link really
