@@ -29,6 +29,8 @@ and <kbd>Enter</kbd> still work.
 | Hear the formatting where you are in a message you write | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> |
 | Move between the sidebar, the list, what is open beside it and a confirmation's **Undo** | <kbd>F6</kbd> |
 | Move a mailbox up or down in the sidebar | <kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>Alt</kbd>+<kbd>↓</kbd> |
+| Open the context menu of what you are on | <kbd>Shift</kbd>+<kbd>F10</kbd> or the Menu key |
+| Move between the people in a message's header; open one's card | <kbd>←</kbd> <kbd>→</kbd>, <kbd>Enter</kbd> |
 | Refresh (check for new mail) | <kbd>F5</kbd> |
 | Go to your reminders | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> |
 | Open Settings | <kbd>Ctrl</kbd>+<kbd>,</kbd> |

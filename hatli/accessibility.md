@@ -75,7 +75,7 @@ holds the loading spinners still and shows animated pictures still; *Full* keeps
 
 ## Keyboard
 
-Everything in Hatli can be done without a mouse. Single letters work on the message list and in a conversation, when you aren't typing in a text field, and can be turned off in Settings ▸ Keyboard (*Single-letter shortcuts*): the keys with Ctrl, Delete and Enter still work.
+Everything in Hatli can be done without a mouse. Single letters work on the message list and in a conversation, when you aren't typing in a text field, and can be turned off in Settings ▸ Keyboard (*Single-letter shortcuts*): the keys with Ctrl, Delete and Enter still work. The command palette resizes the panes: *Wider sidebar*, *Narrower sidebar*, *Wider message list*, *Narrower message list*.
 
 | Action | Shortcut |
 |---|---|
@@ -91,6 +91,9 @@ Everything in Hatli can be done without a mouse. Single letters work on the mess
 | Search | / or Ctrl+F |
 | Send (in a message or the quick reply); save an event or a contact | Ctrl+Enter |
 | On an address you are writing to: move between To, Cc and Bcc; change it; remove it | ←, Enter, Delete |
+| The context menu of what you are on | Shift+F10 or the Menu key |
+| Move between the people in a message's header; open one's card | ←, →, Enter |
+| Copy an event's time, place or organizer, in its details | Enter or Ctrl+C |
 | In a message you write: bold, italic, underline, link | Ctrl+B, Ctrl+I, Ctrl+U, Ctrl+K |
 | In a message you write: hear the formatting where you are | Ctrl+Shift+I |
 | Go to the account group at that place | Ctrl+1 to Ctrl+9 |
