@@ -51,7 +51,8 @@ Settings ▸ Accessibility has:
   shows them still, as **Reduced** motion does.
 - **Underline links**: makes links easy to spot without relying on color. On by default.
 - **Always show the focus ring**: shows it after mouse clicks too, not only when you use the keyboard.
-- **Announce actions**: reads messages like "Archived" or "Sent" to screen readers.
+- **Announce**: what screen readers read out without moving the keyboard. **Actions and errors** reads messages like
+  "Archived" or "Sent". **Only errors** reads only what went wrong, such as a message that wasn't sent.
 
 ## Screen readers
 

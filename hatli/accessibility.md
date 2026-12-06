@@ -124,8 +124,10 @@ built, not just its text:
 - **A message's own text**, its links and its tables are read as a document, inside the conversation.
 - **Headings** have their level, and lists their items. In a conversation each message is a heading, with its
   sender; its date is read in full, and everyone it went to, not only the names that fit on its line.
-- **What happens** without moving the focus is read out: *Archived*, *Sent*, *12 results*, *Showing Work*, and errors
-  when sending. Settings ▸ Accessibility ▸ *Announce actions* (on by default) turns this on and off.
+- **What happens** without moving the focus is read out: *Archived* (with the key that undoes it), *Sent*, *12
+  results*, *Showing Work*, how many conversations a view or filter shows, and errors, such as a message that wasn't
+  sent or an account that needs its password, at once. Settings ▸ Accessibility ▸ *Announce*: *Actions and errors* (the
+  default), *Only errors* or *Nothing*.
 - **Who a message is from**: the address is always shown and read beside the sender's name, and where a link really
   goes is shown before you open it.
 
