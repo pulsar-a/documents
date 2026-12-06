@@ -67,7 +67,7 @@ Everything in Hatli can be done without a mouse. Single letters work on the mess
 | Action | Shortcut |
 |---|---|
 | Command palette: every command, every group, any message | Ctrl+K |
-| Move between the sidebar, the message list and the message | F6 / Shift+F6 |
+| Move between the sidebar, the list and what is open beside it | F6 / Shift+F6 |
 | Next / previous conversation | J / K, or ↓ / ↑ |
 | Open a conversation in its own window | Enter |
 | New message | Ctrl+N or C |
@@ -111,8 +111,8 @@ undone, and *Undo send* gives you time to take back a message after pressing Sen
 Hatli works with Narrator and NVDA on Windows, VoiceOver on the Mac and Orca on Linux, and tells them how the window is
 built, not just its text:
 
-- **The parts of the window** (the sidebar, the message list, the conversation) are named regions, and F6 moves
-  between them.
+- **The parts of the window** (the sidebar, the list, and the conversation, contact or agenda beside it) are named
+  regions, and F6 moves between them.
 - **A message in the list** is read as one sentence, its state first: *Unread, flagged. Timur Ganiev. Launch plan… 3
   messages.*
 - **A message's own text**, its links and its tables are read as a document, inside the conversation.

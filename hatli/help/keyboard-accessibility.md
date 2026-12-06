@@ -24,7 +24,7 @@ and <kbd>Enter</kbd> still work.
 | Flag, pin, snooze until tomorrow, mark as read or unread | <kbd>S</kbd> <kbd>P</kbd> <kbd>H</kbd> <kbd>U</kbd> |
 | Search | <kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>F</kbd> |
 | Send a message; save an event or a contact | <kbd>Ctrl</kbd>+<kbd>Enter</kbd> |
-| Move between the sidebar, the message list, the conversation and a confirmation's **Undo** | <kbd>F6</kbd> |
+| Move between the sidebar, the list, what is open beside it and a confirmation's **Undo** | <kbd>F6</kbd> |
 | Move a mailbox up or down in the sidebar | <kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>Alt</kbd>+<kbd>↓</kbd> |
 | Refresh (check for new mail) | <kbd>F5</kbd> |
 | Open Settings | <kbd>Ctrl</kbd>+<kbd>,</kbd> |
@@ -53,7 +53,7 @@ Settings ▸ Accessibility has:
 
 ## Screen readers
 
-- The sidebar, the message list and the conversation are named parts of the window. <kbd>F6</kbd> moves between them.
+- The sidebar, the list and what is open beside it (a conversation, a contact, the calendar's agenda) are named parts of the window. <kbd>F6</kbd> moves between them.
 - A message in the list is read as one sentence, its state (such as unread) first.
 - Every button, field and menu item has a name, in all of Hatli's languages.
 
