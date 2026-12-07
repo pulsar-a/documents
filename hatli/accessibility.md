@@ -84,7 +84,7 @@ blink rate*, GNOME's *Cursor blinking*).
 
 ## Keyboard
 
-Everything in Hatli can be done without a mouse. Single letters work on the message list and in a conversation, when you aren't typing in a text field, and can be turned off in Settings ▸ Keyboard (*Single-letter shortcuts*): the keys with Ctrl, Delete and Enter still work. The command palette resizes the panes: *Wider sidebar*, *Narrower sidebar*, *Wider message list*, *Narrower message list*.
+Everything in Hatli can be done without a mouse. Single letters work on the message list, in a conversation and in Calendar, when you aren't typing in a text field, and can be turned off in Settings ▸ Keyboard (*Single-letter shortcuts*): the keys with Ctrl, Delete and Enter still work. The command palette resizes the panes: *Wider sidebar*, *Narrower sidebar*, *Wider message list*, *Narrower message list*.
 
 | Action | Shortcut |
 |---|---|
@@ -109,6 +109,9 @@ Everything in Hatli can be done without a mouse. Single letters work on the mess
 | In a message you write: hear the formatting where you are | Ctrl+Shift+I |
 | Go to the account group at that place | Ctrl+1 to Ctrl+9 |
 | Mail, Contacts, Calendar | Ctrl+Shift+1, 2, 3 |
+| In Calendar: move between days; a month, week or day back or on | ← → ↑ ↓; PageUp, PageDown |
+| In Calendar: go to a day's events and back; a new event on the day | Enter, Esc; Ctrl+N |
+| In Calendar: move an event a day or 15 minutes; its end 15 minutes | Alt+arrows; Alt+Shift+↑ ↓ |
 | Show or hide the sidebar | Ctrl+B |
 | Focus mode | Ctrl+Shift+F |
 | Go to your reminders | Ctrl+Shift+M |

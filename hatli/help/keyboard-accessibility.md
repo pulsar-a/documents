@@ -9,7 +9,7 @@ Orca) and follows your system's contrast and motion settings.
 
 ## Keyboard shortcuts
 
-Single letters work on the message list and in a conversation, when you aren't typing in a text field. If you dictate,
+Single letters work on the message list, in a conversation and in Calendar, when you aren't typing in a text field. If you dictate,
 turn off **Single-letter shortcuts** in Settings ▸ Keyboard: the keys with <kbd>Ctrl</kbd>, <kbd>Del</kbd>
 and <kbd>Enter</kbd> still work.
 
@@ -33,6 +33,7 @@ and <kbd>Enter</kbd> still work.
 | Open the ⋯ menu (Windows, Linux) | <kbd>F10</kbd>, or <kbd>Alt</kbd> on Windows |
 | Press a dialog's button by its underlined letter (Windows, Linux) | <kbd>Alt</kbd> and the letter; in an open menu, the letter |
 | Move between the people in a message's header; open one's card | <kbd>←</kbd> <kbd>→</kbd>, <kbd>Enter</kbd> |
+| Move between days in Calendar; move an event a day or 15 minutes | <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd>; <kbd>Alt</kbd> and the arrows |
 | Refresh (check for new mail) | <kbd>F5</kbd> |
 | Go to your reminders | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> |
 | Open Settings | <kbd>Ctrl</kbd>+<kbd>,</kbd> |

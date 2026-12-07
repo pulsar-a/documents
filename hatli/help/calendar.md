@@ -73,6 +73,25 @@ Open the event and choose **Forward** (the arrow at the top of its details). A n
 attached as a file the recipient can add to their calendar, and with what, when and where in its text. You choose
 who gets it, and send it yourself. The file leaves out the event's guests, so their addresses aren't passed on.
 
+## Using the keyboard
+
+| To | Press |
+| --- | --- |
+| Move between days | <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> |
+| Go a month back or on (in Week and Day, a week or a day) | <kbd>PageUp</kbd> <kbd>PageDown</kbd> |
+| Go to the first or last day of the week | <kbd>Home</kbd> <kbd>End</kbd> |
+| Go to today | <kbd>T</kbd> |
+| Make an event on the day you're on | <kbd>Ctrl</kbd>+<kbd>N</kbd> or <kbd>N</kbd> |
+| Go to the day's events (in Week and Day, from the day's heading) | <kbd>Enter</kbd> (<kbd>↓</kbd>) |
+| Move between a day's events; back to the day | <kbd>↑</kbd> <kbd>↓</kbd>, <kbd>Esc</kbd> |
+| Open an event's details; delete it | <kbd>Enter</kbd>, <kbd>Del</kbd> |
+| Move an event a day | <kbd>Alt</kbd>+<kbd>←</kbd> <kbd>Alt</kbd>+<kbd>→</kbd> |
+| Move an event 15 minutes earlier or later | <kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>Alt</kbd>+<kbd>↓</kbd> |
+| Make an event end 15 minutes earlier or later | <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd> <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd> |
+
+A moved event has **Undo**, as a dragged one has. An event with guests opens instead, with its new times, so you can
+email them the changes.
+
 ## Reminders
 
 When an event's alert comes due while Hatli is open, Hatli shows a reminder. In its **Reminders** window you can
