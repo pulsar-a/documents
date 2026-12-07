@@ -95,6 +95,7 @@ Everything in Hatli can be done without a mouse. Single letters work on the mess
 | New message | Ctrl+N or C |
 | Reply, reply all, forward | R, Shift+R, F |
 | Archive, delete (with Undo) | E, Delete |
+| Move to another folder | V |
 | Undo the last action | Ctrl+Z |
 | Flag, pin, snooze until tomorrow, read or unread | S, P, H, U |
 | Search | / or Ctrl+F |
@@ -124,7 +125,7 @@ Everything in Hatli can be done without a mouse. Single letters work on the mess
 | Close the palette or a dialog, leave focus mode, clear the search | Esc |
 | Quit | Ctrl+Q |
 
-⋯ ▸ **Keyboard shortcuts** (on a Mac, in the menu bar) opens Settings ▸ **Keyboard**, which lists them all.
+⋯ ▸ **Keyboard shortcuts** (on a Mac, in the menu bar) opens Settings ▸ **Keyboard**, which lists them all. There, **Change** sets another key for a shortcut and **Reset** sets it back; keys for writing, Delete, Enter, Tab, Esc and the arrows stay as they are.
 
 **Nothing only by drag.** Every drag has a command: *Move to…* for messages, *Move up* and *Move down* for accounts and
 groups, and moving an account to another group in Settings.

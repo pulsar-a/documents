@@ -20,6 +20,7 @@ and <kbd>Enter</kbd> still work.
 | Go to the next or previous conversation | <kbd>J</kbd> <kbd>K</kbd> |
 | Reply, reply all, forward | <kbd>R</kbd> <kbd>Shift</kbd>+<kbd>R</kbd> <kbd>F</kbd> |
 | Archive, delete (both with Undo) | <kbd>E</kbd> <kbd>Del</kbd> |
+| Move to another folder | <kbd>V</kbd> |
 | Undo the last action | <kbd>Ctrl</kbd>+<kbd>Z</kbd> |
 | Flag, pin, snooze until tomorrow, mark as read or unread | <kbd>S</kbd> <kbd>P</kbd> <kbd>H</kbd> <kbd>U</kbd> |
 | Search | <kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>F</kbd> |
@@ -41,6 +42,15 @@ and <kbd>Enter</kbd> still work.
 | Close a dialog, leave focus mode, clear the search | <kbd>Esc</kbd> |
 
 Settings ▸ Keyboard lists every shortcut; ⋯ ▸ Help ▸ **Keyboard shortcuts** opens it.
+
+## Changing a shortcut
+
+1. Open Settings ▸ Keyboard.
+2. Select **Change** beside the shortcut, then press the new key. <kbd>Esc</kbd> keeps the old one.
+3. If another command has that key, Hatli asks whether to swap them.
+
+**Reset** sets a changed shortcut back. Keys for writing, <kbd>Del</kbd>, <kbd>Enter</kbd>, <kbd>Tab</kbd>, <kbd>Esc</kbd> and the arrows can't be
+changed.
 
 ## Text, themes and fonts
 
