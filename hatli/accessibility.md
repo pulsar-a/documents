@@ -101,6 +101,8 @@ Everything in Hatli can be done without a mouse. Single letters work on the mess
 | Send (in a message or the quick reply); save an event or a contact | Ctrl+Enter |
 | On an address you are writing to: move between To, Cc and Bcc; change it; remove it | ←, Enter, Delete |
 | The context menu of what you are on | Shift+F10 or the Menu key |
+| The ⋯ menu (Windows, Linux) | F10, or Alt on Windows |
+| A dialog's button or a menu's row by its underlined letter (Windows, Linux) | Alt and the letter; in an open menu, the letter |
 | Move between the people in a message's header; open one's card | ←, →, Enter |
 | Copy an event's time, place or organizer, in its details | Enter or Ctrl+C |
 | In a message you write: bold, italic, underline, link | Ctrl+B, Ctrl+I, Ctrl+U, Ctrl+K |
