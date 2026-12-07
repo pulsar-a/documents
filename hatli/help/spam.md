@@ -30,7 +30,7 @@ Settings ▸ Mail ▸ **Blocked senders** lists everyone you blocked. Add an add
 ## Unsubscribe
 
 When a newsletter says how to leave its list, **Unsubscribe** shows beside its sender at the top of the message (also
-in **⋯**). Hatli asks first and says where it goes:
+in **⋯**, and when you right-click the conversation). Hatli asks first and says where it goes:
 
 - **At once**: for a newsletter in a Gmail account whose sender Gmail confirmed, Hatli tells the list itself. If the
   list doesn't answer, **Open Link** opens its page.
@@ -38,9 +38,16 @@ in **⋯**). Hatli asks first and says where it goes:
   on, **Undo** in its toast takes it back.
 - **In your browser**: Hatli opens the list's page, where you finish unsubscribing.
 
+The question can also move the sender's mail to Trash: tick **Move … messages from … to Trash**.
+
 The button then says **Unsubscribed**. If the list's mail still comes more than three days later, its message says
 when you unsubscribed and offers **Move to spam and block sender**.
 
 Unsubscribe isn't offered in **Spam** or **Trash**.
 
-To hide the button, turn off Settings ▸ Mail ▸ **Show Unsubscribe in newsletters**.
+To hide the button, turn off Settings ▸ Mail ▸ **Show Unsubscribe in newsletters**. To hide it
+for one sender only, right-click it and choose **Don't show for this sender**; to show it again, choose **Show
+Unsubscribe for this sender** in the message's **⋯** menu.
+
+Settings ▸ Mail lists the **Unsubscribed lists** and the senders under **Unsubscribe hidden**.
+Removing a list from **Unsubscribed lists** doesn't subscribe you again: its messages offer **Unsubscribe** again.
