@@ -85,6 +85,8 @@ Settings ▸ Accessibility has:
 - **Animated pictures**: **Play briefly** stops animated pictures in messages after about 5 seconds. **Don't play**
   shows them still, as **Reduced** motion does. A picture that flashes is always shown still.
 - **Underline links**: makes links easy to spot without relying on color. On by default.
+- **Check messages before sending**: before a message goes, asks about a picture in your signature without a
+  description, a link that says only "click here", or a message that is only a picture.
 - **Always show the focus ring**: shows it after mouse clicks too, not only when you use the keyboard.
 - **Announce**: what screen readers read out without moving the keyboard. **Actions and errors** reads messages like
   "Archived" or "Sent". **Only errors** reads only what went wrong, such as a message that wasn't sent.

@@ -166,7 +166,9 @@ built, not just its text:
 - **A message's own text**, its links and its tables are read as a document, inside the conversation.
 - **Writing**: turning formatting on or off is read out (*Bold on*, *Link added*), and a file you attach is read with
   its size. Spelling is checked as you write, and a misspelled word is read as *Misspelled* when the caret comes into
-  it. A picture in your signature can have a description, sent as its alternative text.
+  it. Settings ▸ Accessibility ▸ *Check messages before sending* asks, before a message goes, about a picture without a
+  description, a link that says only "click here", or a message that is only a picture. A picture in your signature can have a description, sent as its
+  alternative text.
 - **Headings** have their level, and lists their items. In a conversation each message is a heading, with its
   sender; its date is read in full, and everyone it went to, not only the names that fit on its line.
 - **What happens** without moving the focus is read out: *Archived* (with the key that undoes it), *Sent*, *12
