@@ -4,7 +4,7 @@ permalink: /hatli/accessibility/
 
 # Hatli: Accessibility
 
-**Last updated: December 6, 2026**
+**Last updated: December 7, 2026**
 
 Hatli should work for everyone: whether you read and write your mail with a mouse, only the keyboard, a switch, your
 voice or a screen reader; whether you need more contrast, larger text or less motion. This page lists what Hatli does
@@ -44,6 +44,9 @@ Shortcuts are written for Windows and Linux; on a Mac, use ⌘ for Ctrl.
   message's text, Ctrl+=, Ctrl+- and Ctrl with the mouse wheel change it, Ctrl+0 sets it back to 100 %, and the
   message's ⋯ menu has *Larger message text* and *Smaller message text*. To leave the system's text size out, turn off
   *Start from the system's text size* there.
+- **Scroll bars and transparency.** When your system always shows scroll bars (Windows' *Always show scrollbars*,
+  macOS's *Show scroll bars: Always*, GNOME without overlay scroll bars), Hatli does too. When it reduces transparency
+  (Windows' *Transparency effects* off, macOS's *Reduce transparency*), the sidebar is opaque.
 - **Fonts.** Settings ▸ Appearance: Inter, Atkinson Hyperlegible, Literata, Andika, OpenDyslexic or any font installed
   on your computer, chosen apart for Hatli itself and for your mail.
 - **Density.** *Compact*, *Comfortable* or *Spacious*: how much room the rows and lists have.
@@ -71,9 +74,13 @@ Animated pictures in messages (GIFs) play for about five seconds, then stop. Set
 pictures* can keep them playing, or show them still. A picture that flashes more than three times a second is always
 shown still, and the message says so.
 
-Settings ▸ Accessibility ▸ Motion: *System* (the default) follows your system: Windows' *Animation effects*, macOS's
-*Reduce motion*, GNOME's animations. *Reduced* turns off every fade and slide in Hatli, its standard controls included,
-holds the loading spinners still and shows animated pictures still; *Full* keeps the fades and slides.
+Settings ▸ Accessibility ▸ Motion: *System* (the default) follows your system, also when you change it while Hatli
+runs: Windows' *Animation effects*, macOS's *Reduce motion*, GNOME's and KDE's animations. *Reduced* turns off every
+fade and slide in Hatli, its standard controls included, holds the loading spinners still, shows animated pictures
+still and stops the text cursor blinking; *Full* keeps the fades and slides.
+
+The text cursor blinks at your system's rate, and not at all when your system turns blinking off (Windows' *Cursor
+blink rate*, GNOME's *Cursor blinking*).
 
 ## Keyboard
 
