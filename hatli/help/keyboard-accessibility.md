@@ -63,6 +63,8 @@ changed.
 - Settings ▸ Appearance has the themes (light, dark and high contrast among them), the
   fonts (Atkinson Hyperlegible and OpenDyslexic among them), a separate size for the text of your mail, and how
   much room the rows have.
+- **Line spacing** and **Line length**, in Settings ▸ Appearance or Settings ▸ Accessibility, space out the lines of
+  plain-text messages and keep them short.
 - Hatli switches to high contrast by itself when your system's high contrast is on, whatever theme you chose. To keep
   your theme, turn off **Use high contrast when the system does** in Settings ▸ Accessibility or Settings ▸ Appearance.
 

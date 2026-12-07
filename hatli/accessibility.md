@@ -49,6 +49,8 @@ Shortcuts are written for Windows and Linux; on a Mac, use ⌘ for Ctrl.
   (Windows' *Transparency effects* off, macOS's *Reduce transparency*), the sidebar is opaque.
 - **Fonts.** Settings ▸ Appearance: Inter, Atkinson Hyperlegible, Literata, Andika, OpenDyslexic or any font installed
   on your computer, chosen apart for Hatli itself and for your mail.
+- **Line spacing and line length.** Settings ▸ Appearance or Settings ▸ Accessibility: *Line spacing* from 1.2 to 2.0,
+  and *Line length* of about 70 or 90 characters, for plain-text messages and those shown in your theme's colors.
 - **Density.** *Compact*, *Comfortable* or *Spacious*: how much room the rows and lists have.
 - **Plain text.** Settings ▸ Mail ▸ *Prefer plain text* shows a message's plain-text version, in your font and colors,
   when it has one.
