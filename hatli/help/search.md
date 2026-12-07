@@ -30,6 +30,7 @@ words: `from:anna has:attachment invoice`.
 | `subject:invoice` | words in the subject |
 | `account:work` | messages of an account, by its name |
 | `has:attachment` | messages with attachments |
+| `has:unsubscribe` | mail from lists you can unsubscribe from |
 | `is:unread`, `is:read` | unread or read messages |
 | `is:flagged`, `is:pinned` | flagged or pinned messages |
 | `category:newsletters` | a category: `primary`, `people`, `updates`, `newsletters` or `receipts` |
@@ -42,6 +43,7 @@ words: `from:anna has:attachment invoice`.
 - `after:` and `before:` also take a month (`2026-11`) or a year (`2026`).
 - A value with spaces goes in quotes: `from:"Anna Lee"`.
 - A search word Hatli doesn't know is searched as an ordinary word.
+- `has:unsubscribe` doesn't find mail that Hatli downloaded before December 2026.
 
 ## Search filters
 
