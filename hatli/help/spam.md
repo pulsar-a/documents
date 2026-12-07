@@ -32,6 +32,8 @@ Settings ▸ Mail ▸ **Blocked senders** lists everyone you blocked. Add an add
 When a newsletter says how to leave its list, **Unsubscribe** shows beside its sender at the top of the message (also
 in **⋯**). Hatli asks first and says where it goes:
 
+- **At once**: for a newsletter in a Gmail account whose sender Gmail confirmed, Hatli tells the list itself. If the
+  list doesn't answer, **Open Link** opens its page.
 - **By email**: Hatli sends a short email to the list's address from your account. With [Undo send](undo.md#undo-send)
   on, **Undo** in its toast takes it back.
 - **In your browser**: Hatli opens the list's page, where you finish unsubscribing.

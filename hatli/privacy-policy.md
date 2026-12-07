@@ -4,7 +4,7 @@ permalink: /hatli/privacy/
 
 # Hatli: Privacy Policy
 
-**Last updated: December 5, 2026**
+**Last updated: December 7, 2026**
 
 Hatli is an email app for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Hatli.
@@ -190,6 +190,15 @@ never from your own computer or local network. It never asks about personal addr
 or Outlook). The website (and the server it keeps its icon or logo on) learns your IP address and the time, but not
 which message you got, or that you opened it. Hatli keeps each icon on your computer for 30 days, and asks a website
 that has none again only after 7 days. I receive nothing.
+
+### Unsubscribing
+
+When you press *Unsubscribe* in a newsletter that came to a Gmail account, and Gmail confirmed that the newsletter's
+sender signed its unsubscribe address, Hatli asks you, then tells that address that you unsubscribe (the one-click
+request of RFC 8058). It sends only that request, over an encrypted connection, without cookies, and never to your
+own computer or local network. The newsletter's website learns your IP address and the time, and, from the address
+it gave, which subscription it is. For other newsletters, Hatli sends an email from your account or opens the
+newsletter's page in your browser instead, as it says when it asks. I receive nothing.
 
 ### Update checks
 
