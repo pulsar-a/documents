@@ -51,3 +51,11 @@ Unsubscribe for this sender** in the message's **⋯** menu.
 
 Settings ▸ Mail lists the **Unsubscribed lists** and the senders under **Unsubscribe hidden**.
 Removing a list from **Unsubscribed lists** doesn't subscribe you again: its messages offer **Unsubscribe** again.
+
+## Subscriptions
+
+To see every newsletter you get, choose **Subscriptions…** in the **⋯** menu (on a Mac, the **Window** menu). It lists
+the mailing lists of the last 90 days, those that sent the most in the last 30 days first. For each:
+
+- **Unsubscribe**: as from one of its messages.
+- **Delete all**: moves the list's mail in that account to Trash, with **Undo** in its row.
