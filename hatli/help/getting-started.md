@@ -43,6 +43,12 @@ Create groups in Settings ▸ Groups. <kbd>Ctrl</kbd>+<kbd>1</kbd> to <kbd>Ctrl<
 Press <kbd>Ctrl</kbd>+<kbd>K</kbd> and type what you're looking for: a command, a group, a message in any account, or a Help topic.
 Choose a result to run or open it.
 
+## Spelling
+
+Misspelled words are underlined as you write, using your system's dictionaries. Right-click one for suggestions,
+**Add to dictionary** or **Ignore**. To check another language, choose it in the message's toolbar. To turn it off,
+turn off **Check spelling** in Settings ▸ Mail.
+
 ## Focus mode
 
 **Focus mode** (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd>) gives the conversation you're reading the whole window. Press <kbd>Esc</kbd> to leave it.

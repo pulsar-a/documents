@@ -95,7 +95,8 @@ Settings ▸ Accessibility has:
 - A message in the list is read as one sentence, its state (such as unread) first.
 - An event is read with its day and time, title, place, your answer and its calendar.
 - A reminder is read out when it comes.
-- In a message you write, turning formatting on or off is read out. A file you attach is read with its size.
+- In a message you write, turning formatting on or off is read out. A file you attach is read with its size. A
+  misspelled word is read as "Misspelled" when the caret comes into it.
 - In the sidebar, an account or a heading is read as expanded or collapsed. <kbd>→</kbd> and <kbd>←</kbd> expand and collapse it. A
   mailbox is read with its unread count, or with its problem, such as a password needed.
 - Every button, field and menu item has a name, in all of Hatli's languages.
