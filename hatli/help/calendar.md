@@ -78,11 +78,13 @@ who gets it, and send it yourself. The file leaves out the event's guests, so th
 | To | Press |
 | --- | --- |
 | Move between days | <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> |
-| Go a month back or on (in Week and Day, a week or a day) | <kbd>PageUp</kbd> <kbd>PageDown</kbd> |
+| Go a month back or on (in Week and Day, a week or a day) | <kbd>Page Up</kbd> <kbd>Page Down</kbd> |
 | Go to the first or last day of the week | <kbd>Home</kbd> <kbd>End</kbd> |
 | Go to today | <kbd>T</kbd> |
-| Make an event on the day you're on | <kbd>Ctrl</kbd>+<kbd>N</kbd> or <kbd>N</kbd> |
+| Make an event on the day or at the hour you're on | <kbd>Ctrl</kbd>+<kbd>N</kbd> or <kbd>N</kbd> |
 | Go to the day's events (in Week and Day, from the day's heading) | <kbd>Enter</kbd> (<kbd>↓</kbd>) |
+| Move between the hours in Week and Day; back to the day | <kbd>Tab</kbd> from the days, then <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd>, <kbd>Esc</kbd> |
+| Go to the event at the hour you're on, or make one there | <kbd>Enter</kbd> |
 | Move between a day's events; back to the day | <kbd>↑</kbd> <kbd>↓</kbd>, <kbd>Esc</kbd> |
 | Open an event's details; delete it | <kbd>Enter</kbd>, <kbd>Del</kbd> |
 | Move an event a day | <kbd>Alt</kbd>+<kbd>←</kbd> <kbd>Alt</kbd>+<kbd>→</kbd> |

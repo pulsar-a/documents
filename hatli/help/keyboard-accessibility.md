@@ -34,7 +34,10 @@ and <kbd>Enter</kbd> still work.
 | Open the ⋯ menu (Windows, Linux) | <kbd>F10</kbd>, or <kbd>Alt</kbd> on Windows |
 | Press a dialog's button by its underlined letter (Windows, Linux) | <kbd>Alt</kbd> and the letter; in an open menu, the letter |
 | Move between the people in a message's header; open one's card | <kbd>←</kbd> <kbd>→</kbd>, <kbd>Enter</kbd> |
-| Move between days in Calendar; move an event a day or 15 minutes | <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd>; <kbd>Alt</kbd> and the arrows |
+| Move between days in Calendar | <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> |
+| Move between the hours in the Day and Week views | <kbd>Tab</kbd> from the days, then <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> |
+| Make an event on the day or at the hour you're on | <kbd>Ctrl</kbd>+<kbd>N</kbd> or <kbd>N</kbd> |
+| Move an event a day or 15 minutes | <kbd>Alt</kbd> and the arrows |
 | Refresh (check for new mail) | <kbd>F5</kbd> |
 | Go to your reminders | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> |
 | Open Settings | <kbd>Ctrl</kbd>+<kbd>,</kbd> |
