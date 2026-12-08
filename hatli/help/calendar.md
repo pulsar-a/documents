@@ -24,7 +24,8 @@ answer goes, and warns you when the event clashes with another.
 
 - **Accept** and **Maybe** put the event in your calendar; **Decline** takes it out.
 - Your answer is sent to the organizer as a message ("Accepted:", "Tentative:" or "Declined:" and the event's
-  title), with **Undo**.
+  title). Until it goes, the card counts down, with **Send Now** and **Undo**.
+- Once sent, your answer is in Sent, not in the conversation.
 
 In Calendar, **Needs reply** lists the invitations you haven't answered.
 

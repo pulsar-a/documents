@@ -34,8 +34,8 @@ deleted from your mail server too and can't be brought back.
 After you choose **Send**, the message waits a few seconds before it goes, so you can take it back:
 
 - Choose **Undo** in the confirmation that appears. The message becomes a draft again and opens, so you can change it.
-- Until it goes, the message counts down in the conversation, with **Send Now** and **Undo**. In Drafts it is marked
-  "Sending soon".
+- Until it goes, the message counts down in the conversation, with **Send Now** and **Undo** (an answer to an
+  invitation, on the invitation's card). In Drafts it is marked "Sending soon".
 
 To change how long it waits, set Settings ▸ Mail ▸ **Undo send**: from off to 30 seconds, 5
 by default.
