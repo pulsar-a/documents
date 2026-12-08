@@ -66,3 +66,16 @@
       url: /brinebook/accessibility/
     - title: Support
       url: /brinebook/support/
+- id: duslar
+  name: Duslar
+  documents:
+    - title: Privacy
+      url: /duslar/privacy/
+    - title: Terms
+      url: /duslar/terms/
+    - title: Accessibility
+      url: /duslar/accessibility/
+    - title: Support
+      url: /duslar/support/
+    - title: Delete account
+      url: /duslar/delete-account/
