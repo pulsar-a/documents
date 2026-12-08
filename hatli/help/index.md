@@ -11,6 +11,7 @@ How to set up Hatli and use it. The same articles are in the app: **⋯ ▸ Help
 - [Setting up your own server](own-server.md)
 - [When an account can't connect](cant-connect.md)
 - [Search](search.md)
+- [Signatures](signatures.md)
 - [Calendar and invitations](calendar.md)
 - [Pictures in messages](pictures.md)
 - [Undo, Trash and Undo send](undo.md)
