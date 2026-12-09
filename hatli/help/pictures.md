@@ -14,6 +14,12 @@ blocked."
   conversation, they load without asking.
 - **Always load from this sender** loads them now, and in every message from that address.
 
+To keep them blocked:
+
+- **Never load from this sender** keeps them blocked in every message from that address, and Hatli stops asking.
+- **Never load from** a domain, such as **Never load from example.com**, does the same for everyone at that domain.
+  It isn't offered for your own domain, or for one that millions of people share, such as gmail.com.
+
 ## Senders you trust
 
 Settings ▸ Privacy ▸ **Senders you trust** lists the addresses whose pictures always load.
@@ -21,6 +27,17 @@ Settings ▸ Privacy ▸ **Senders you trust** lists the addresses whose picture
 - To add a sender, type their whole email address there, or choose **Always load from this sender** in one of their
   messages.
 - To stop trusting a sender, remove them from the list. Their pictures are blocked again until you choose.
+
+## Senders whose pictures never load
+
+Settings ▸ Privacy ▸ **Senders whose pictures never load** lists the addresses and domains
+whose pictures stay blocked, even when **Pictures from the web** is **Always load**.
+
+- To add one, type an address, or a domain such as @example.com, or choose **Never load from this sender** in one of
+  their messages.
+- A message from them says that their pictures never load, and offers **Load pictures** for that conversation.
+- An address is in one list only: trusting a sender takes them off this list, and the other way round. A sender you
+  trust still gets their pictures loaded when their whole domain is on this list.
 
 ## Tracking pictures
 
