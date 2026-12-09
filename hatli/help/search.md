@@ -51,6 +51,7 @@ The filter button beside the search box narrows the list and the search at once:
 
 - **Search in**: This mailbox, All mail in this group, or All accounts.
 - **Account**, **From** and **Date** (Today, Last 7 days, Last 30 days, This year).
+- **Subject only**: your words are looked for in the subject alone.
 - **Only**: Unread, Flagged, Attachments.
 
 **Clear filters** takes them all off.

@@ -21,7 +21,7 @@ Choose **Add your first account** on the welcome page, or **Add account** at the
 
 - **Mail**, **Contacts** and **Calendar**, at the far left, switch between the three (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>1</kbd>,
   <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>2</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>3</kbd>).
-- **Mailboxes**, in the sidebar (Inbox, Flagged, Drafts, Sent and so on), show mail from all your accounts together.
+- **Mailboxes**, in the sidebar (Inbox, Unread, Flagged, Drafts, Sent and so on), show mail from all your accounts together.
   Under **Accounts**, each account has its own folders.
 - The **⋯** menu has New message, Add account, Settings and Help. On a Mac, these are in the menu bar.
 
