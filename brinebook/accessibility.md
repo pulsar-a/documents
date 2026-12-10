@@ -4,7 +4,7 @@ permalink: /brinebook/accessibility/
 
 # Brinebook: Accessibility
 
-**Last updated: November 30, 2026**
+**Last updated: December 11, 2026**
 
 Brinebook should work for everyone: whether you use a mouse, only the keyboard, your voice or a screen reader; whether
 you need more contrast, larger text or less motion. This page lists what Brinebook does for that on Windows, macOS and
@@ -48,11 +48,13 @@ Nothing in Brinebook is told only by color:
 
 ## Less motion
 
-Brinebook has little motion to begin with: short fades and slides when you point at or choose something, and nothing
-that moves while you read or type. Nothing loops and nothing blinks.
+Brinebook has little motion to begin with: short fades and slides when you point at or choose something. Only two
+small things keep moving: the spinner while your journal is being read, and, in the list of ferments, the small green
+ring that turns beside each jar that is fermenting. Nothing blinks.
 
 Settings ▸ Look ▸ *Motion*: on *Match system* it follows your system (Windows' *Animation effects*, macOS's *Reduce
-motion*, GNOME's animations); *Reduced* takes out every animation, the standard controls' included.
+motion*, GNOME's animations); *Reduced* takes out every animation, the standard controls' included; a fermenting
+jar's ring is then a still green dot.
 
 ## Keyboard
 
