@@ -4,65 +4,75 @@ permalink: /hatli/help/add-account/
 
 # Add an account
 
-Hatli connects straight to your mail provider: there is no server of Hatli's in between. You can add as many accounts
-as you like.
+You can add as many accounts as you like. Hatli connects directly to each provider: your mail and your passwords never
+pass through a Hatli server.
 
 ## Where to start
 
-- **Add account** at the foot of the sidebar, in the ⋯ menu, or in Settings ▸ Accounts.
-- On a Mac, **File ▸ Add account** in the menu bar.
-- Or add an account now.
+1. Choose **Add account** at the bottom of the sidebar, or add an account now. It is also in the
+   ⋯ menu and in Settings ▸ Accounts; on a Mac, in the **File** menu.
+2. Type your email address and choose **Continue** (**Continue with Gmail**, for example), or press Enter. Or choose
+   your provider's card below it.
+3. Sign in the way your provider needs:
 
-Choose your provider: **Gmail**, **Outlook**, **iCloud Mail**, **Fastmail**, **Yahoo Mail** or **Other (IMAP)**. You
-can also type your address and choose **Continue**: Hatli finds the provider from it.
+| Provider | How you sign in |
+| --- | --- |
+| Gmail, Outlook (Outlook.com, Hotmail, Live, Microsoft 365) | [In your browser](#gmail-and-outlook) |
+| iCloud Mail, Fastmail, Yahoo Mail | [With an app password](#app-passwords) |
+| Any other provider, or your own server | [With its server settings](own-server.md) |
 
 ## Gmail and Outlook
 
-Gmail and Outlook (Outlook.com, Hotmail, Live and Microsoft 365) sign in in your browser:
+1. Choose **Sign in with Google** or **Sign in with Microsoft**. Your browser opens.
+2. Sign in there, and allow Hatli the access it asks for.
+3. Go back to Hatli. Your mail starts to arrive, and you can close the browser tab.
 
-1. Choose **Sign in with Google** or **Sign in with Microsoft**. Hatli opens your browser.
-2. Sign in there, and allow Hatli what it asks.
-3. Go back to Hatli: your mail is on its way. You can close the browser's tab.
+You sign in on your provider's own page, so Hatli never sees your password.
 
-Your password never passes through Hatli. If you typed an address and then sign in with another, Hatli says so: sign
-in with the address you typed, or change it.
+If it doesn't work:
 
-If signing in takes longer than 5 minutes, or is cancelled in the browser, Hatli says so, and you can try again.
+- **You signed in with another address** than the one you typed in Hatli: sign in again with that address, or change
+  the address in Hatli.
+- **Signing in was cancelled, or took longer than 5 minutes**: start again from step 1.
 
 ## App passwords
 
-iCloud Mail, Fastmail and Yahoo Mail ask for an **app password**: a password you make in your provider's security
-settings for one app, not the password you sign in to the provider with.
+iCloud Mail, Fastmail and Yahoo Mail need an **app password** instead of your usual password: a separate password
+that you create in your provider's security settings, for Hatli only.
 
-1. Make an app password at your provider:
-   [iCloud](https://support.apple.com/102654), [Fastmail](https://www.fastmail.help/hc/en-us/articles/360058752854)
-   or [Yahoo](https://help.yahoo.com/kb/SLN15241.html). Add account links your provider's page too, under
-   **App password**: *How to make an app password for …* opens it in your browser.
+1. Create an app password at your provider: [iCloud](https://support.apple.com/102654),
+   [Fastmail](https://www.fastmail.help/hc/en-us/articles/360058752854) or
+   [Yahoo](https://help.yahoo.com/kb/SLN15241.html). Add account links to the same page, under **App password**.
 2. In Hatli, fill in **Email address**, **Your name** (what people see as the sender) and **App password**.
 3. Choose **Add account**.
 
 Hatli keeps the password in your system's keychain, never in a file.
 
-## Other providers and your own server
-
-Choose **Other (IMAP)** for any other provider. You'll need its servers and ports:
-[Setting up your own server](own-server.md) explains them.
-
 ## Before the account is added
 
-Hatli checks the connection to your mail servers and signs in first. If something is wrong, it says which server and
-what to check:
+Hatli first checks that it can connect to your mail servers and sign in. If it can't, it names the server and says
+what is wrong:
 
-- the address and password weren't accepted (check them, and that it's an app password if your provider asks for one);
-- the server couldn't be reached (check its name and port, and that you're online). You can choose **Add Anyway**,
-  and Hatli connects when it can;
-- the server doesn't offer an encrypted connection Hatli can trust, so Hatli won't send your password to it.
+- **The address and password weren't accepted.** Check both. If your provider needs an app password, make sure you
+  used one.
+- **The server couldn't be reached.** Check the server's name and port, and that you're online. To skip the check,
+  choose **Add Anyway**: Hatli connects when it can.
+- **The server answered in a way Hatli can't use.** Check the [server settings](own-server.md).
+- **The server doesn't offer an encrypted connection Hatli can trust.** Hatli won't send your password to it. See
+  [Encryption and certificates](own-server.md#encryption-and-certificates).
+
+## When it's added
+
+Hatli says **You're all set**, and your mail starts to arrive. Choose **Done**, or **Add another account**: your name
+is kept for it.
 
 ## Contacts and calendar
 
-**Sync contacts** and **Sync calendar** copy the account's address book and calendars into Hatli, kept encrypted on
-this computer. Both are on by default where your provider allows it, and read only: nothing changes on the server.
-**Edit contacts** and **Edit calendar** let Hatli change them there too; they are off until you turn them on.
+Hatli can also show the account's address book and calendars:
 
-You can change all of this later in the account's settings: Settings ▸ Accounts, then
-**Edit account**.
+- **Sync contacts** and **Sync calendar** copy them to this computer, where they are kept encrypted. Both are on by
+  default where your provider allows it. Hatli only reads them: nothing changes at your provider.
+- **Edit contacts** and **Edit calendar** let the changes you make in Hatli be saved at your provider too. Both are
+  off until you turn them on.
+
+To change these later, open Settings ▸ Accounts and choose **Edit account**.
