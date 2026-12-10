@@ -4,7 +4,7 @@ permalink: /hatli/privacy/
 
 # Hatli: Privacy Policy
 
-**Last updated: December 7, 2026**
+**Last updated: December 10, 2026**
 
 Hatli is an email app for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Hatli.
@@ -102,6 +102,10 @@ Settings ▸ Storage shows how much space each part takes and opens the folder.
   links in Hatli (on Windows, in Windows' own settings; on macOS, your Mac asks you first). On Windows, a copy of Hatli
   that wasn't installed first lists itself among your email apps, in your user's registry (`Software\Hatli`,
   `Software\Classes\Hatli.Url.mailto`).
+- **Opening at login**, only if you turn it on in Settings ▸ General: on Windows, a value in your user's registry
+  (`Software\Microsoft\Windows\CurrentVersion\Run`; the Microsoft Store edition is turned on in Windows' Startup apps
+  settings instead); on macOS, a login item, listed in System Settings ▸ General ▸ Login Items; on Linux, `hatli.desktop`
+  in `~/.config/autostart`.
 - **The web engine's folder** (`engine`), used by the system's web engine that shows HTML mail. It runs in private
   mode and keeps no mail there.
 
