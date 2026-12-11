@@ -50,5 +50,5 @@ every 5 minutes. Meanwhile you can still read the mail kept on this computer.
 ## The connection isn't secure
 
 Hatli connects only over an encrypted connection, to a server whose certificate your system trusts. When the server
-doesn't offer that, Hatli doesn't connect, and doesn't try again by itself. Check the server's settings:
+doesn't offer that, Hatli doesn't connect, and tries again every 5 minutes. Check the server's settings:
 [Encryption and certificates](own-server.md#encryption-and-certificates) explains what Hatli needs.
