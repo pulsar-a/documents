@@ -104,8 +104,8 @@ Settings ▸ Accessibility ▸ Motion: *System* (the default) follows your syste
 *Reduce motion*, GNOME's animations. *Reduced* turns off every fade, slide and easing in Uku, its standard controls
 included; *Full* keeps them.
 
-A notch of the mouse wheel glides the page, the sidebar's files and Settings rather than jumping them. With
-*Reduced* they jump, and *Smooth scrolling* in the same group turns the glide off whatever the motion.
+A notch of the mouse wheel glides whatever it scrolls (the page, the sidebar, Settings) rather than jumping it. With
+*Reduced* it jumps, and *Smooth scrolling* in the same group turns the glide off whatever the motion.
 
 The heading marks beside the page grow into a list of the headings when you point at them, magnified around the
 pointer. Settings ▸ Reading ▸ *Heading marks* ▸ *On hover*: *All headings* shows the same list at
