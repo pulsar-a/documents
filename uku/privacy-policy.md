@@ -4,7 +4,7 @@ permalink: /uku/privacy/
 
 # Uku: Privacy Policy
 
-**Last updated: November 30, 2026**
+**Last updated: December 16, 2026**
 
 Uku is a Markdown reader for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Uku.
@@ -30,6 +30,9 @@ everything else on the page are drawn on your computer.
 speech voices; on a Mac, the Mac's own voices). Uku never sends the text to an online speech service.
 
 Searching your files reads them on your computer when you search. Uku doesn't build or keep a search index on disk.
+
+To open big documents quickly, Uku may read the big ones in your recent and pinned lists ahead of time, while it is
+idle, and only those on your computer. What it prepares from them stays in memory until you quit.
 
 To show what changed in a document since its last commit, Uku asks Git, if it is installed on your computer, for the
 document as that commit has it. It only reads; nothing is sent anywhere. (Not in the Mac App Store edition.)
