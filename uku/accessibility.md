@@ -4,7 +4,7 @@ permalink: /uku/accessibility/
 
 # Uku: Accessibility
 
-**Last updated: November 30, 2026**
+**Last updated: December 16, 2026**
 
 Uku should work for everyone: whether you read with a mouse, only the keyboard, a switch, your voice or a screen reader;
 whether you need more contrast, larger text, more space between the lines, less motion or the text read aloud. This page
@@ -103,6 +103,9 @@ never animates when a document changes on disk, and read aloud moves the page in
 Settings ▸ Accessibility ▸ Motion: *System* (the default) follows your system: Windows' *Animation effects*, macOS's
 *Reduce motion*, GNOME's animations. *Reduced* turns off every fade, slide and easing in Uku, its standard controls
 included; *Full* keeps them.
+
+A notch of the mouse wheel glides the sidebar's files rather than jumping them. With *Reduced* they jump, and Settings ▸
+General ▸ *Smooth scrolling* turns the glide off whatever the motion.
 
 The heading marks beside the page grow into a list of the headings when you point at them, magnified around the
 pointer. Settings ▸ Reading ▸ *Heading marks* ▸ *On hover*: *All headings* shows the same list at
