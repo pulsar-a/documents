@@ -4,7 +4,7 @@ permalink: /hatli/privacy/
 
 # Hatli: Privacy Policy
 
-**Last updated: December 10, 2026**
+**Last updated: December 18, 2026**
 
 Hatli is an email app for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Hatli.
@@ -207,10 +207,12 @@ newsletter's page in your browser instead, as it says when it asks. I receive no
 ### Update checks
 
 The editions downloaded from Hatli's website can check for updates: when you click *Check for updates…*, or, if you
-turn it on in Settings ▸ General (**off by default**), when Hatli starts, at most once a day. Hatli asks GitHub, where its releases
-are published (`api.github.com`), for the latest release. Like any connection to a website, this reveals your IP
-address to GitHub, and the request names Hatli and its version. It contains nothing about you or your mail, and I
-receive nothing from it.
+turn on *Check for updates automatically* in Settings ▸ General (**off by default**), once a day, when Hatli starts and
+while it stays open. Hatli asks GitHub, where its releases are published (`api.github.com`), for the latest release.
+If there is a newer one and you click *Update*, Hatli downloads it from GitHub, checks that it is exactly the published
+file and that it is signed with my own key, and installs it when you quit Hatli. Like any connection to a website, this
+reveals your IP address to GitHub, and the request names Hatli and its version. It contains nothing about you or your
+mail, and I receive nothing from it.
 
 The Microsoft Store and Mac App Store editions are updated by their store.
 
