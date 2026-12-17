@@ -17,7 +17,8 @@ pass through a Hatli server.
 
 | Provider | How you sign in |
 | --- | --- |
-| Gmail, Outlook (Outlook.com, Hotmail, Live, Microsoft 365) | [In your browser](#gmail-and-outlook) |
+| Gmail | [In your browser](#gmail-and-outlook), or [with an app password](#app-passwords) |
+| Outlook (Outlook.com, Hotmail, Live, Microsoft 365) | [In your browser](#gmail-and-outlook) |
 | iCloud Mail, Fastmail, Yahoo Mail | [With an app password](#app-passwords) |
 | Any other provider, or your own server | [With its server settings](own-server.md) |
 
@@ -35,13 +36,17 @@ If it doesn't work:
   the address in Hatli.
 - **Signing in was cancelled, or took longer than 5 minutes**: start again from step 1.
 
+Where Hatli doesn't show **Sign in with Google**, Gmail takes an [app password](#app-passwords). Where it doesn't show
+**Sign in with Microsoft**, Outlook accounts can't be added.
+
 ## App passwords
 
-iCloud Mail, Fastmail and Yahoo Mail need an **app password** instead of your usual password: a separate password
-that you create in your provider's security settings, for Hatli only.
+iCloud Mail, Fastmail, Yahoo Mail, and Gmail where Hatli doesn't show **Sign in with Google**, need an **app
+password** instead of your usual password: a separate password that you create in your provider's security settings,
+for Hatli only.
 
-1. Create an app password at your provider: [iCloud](https://support.apple.com/102654),
-   [Fastmail](https://www.fastmail.help/hc/en-us/articles/360058752854) or
+1. Create an app password at your provider: [Gmail](https://support.google.com/accounts/answer/185833),
+   [iCloud](https://support.apple.com/102654), [Fastmail](https://www.fastmail.help/hc/en-us/articles/360058752854) or
    [Yahoo](https://help.yahoo.com/kb/SLN15241.html). Add account links to the same page, under **App password**.
 2. In Hatli, fill in **Email address**, **Your name** (what people see as the sender) and **App password**.
 3. Choose **Add account**.
