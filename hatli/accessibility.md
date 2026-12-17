@@ -4,7 +4,7 @@ permalink: /hatli/accessibility/
 
 # Hatli: Accessibility
 
-**Last updated: December 7, 2026**
+**Last updated: December 17, 2026**
 
 Hatli should work for everyone: whether you read and write your mail with a mouse, only the keyboard, a switch, your
 voice or a screen reader; whether you need more contrast, larger text or less motion. This page lists what Hatli does
@@ -62,7 +62,8 @@ Nothing in Hatli is told only by color:
 - An account's color always comes with its name or its initials.
 - Unread messages are bold as well as marked.
 - Flagged, pinned and snoozed messages have icons and names.
-- Links are underlined (Settings ▸ Accessibility ▸ *Underline links*, on by default).
+- Links are underlined, unless a message styles them without an underline. Settings ▸ Accessibility ▸ *Underline all
+  links* underlines those too.
 - Errors say what is wrong in words. When something stops Send or Save, such as a wrong address, the keyboard goes to
   that field, and a screen reader says the error every time.
 

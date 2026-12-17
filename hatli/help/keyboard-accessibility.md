@@ -87,7 +87,8 @@ Settings ▸ Accessibility has:
 - **Motion**: **Reduced** turns off fading and sliding animations. **System** follows your system's setting.
 - **Animated pictures**: **Play briefly** stops animated pictures in messages after about 5 seconds. **Don't play**
   shows them still, as **Reduced** motion does. A picture that flashes is always shown still.
-- **Underline links**: makes links easy to spot without relying on color. On by default.
+- **Underline all links**: also underlines links a message styles without an underline, such as buttons. Links a
+  message doesn't style are always underlined.
 - **Check messages before sending**: before a message goes, asks about a picture in your signature without a
   description, a link that says only "click here", or a message that is only a picture.
 - **Always show the focus ring**: shows it after mouse clicks too, not only when you use the keyboard.
