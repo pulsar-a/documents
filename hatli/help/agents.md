@@ -23,8 +23,18 @@ applies at once, to agents already connected too.
 
 - **By default** an agent can find and read your mail (Spam and Trash excepted), write drafts, and see your calendar.
 - **Off until you turn them on**: **Show Spam** (spam often holds mail written to trick an agent), **Show Trash**,
-  **Allow adding events** and **Allow changing events**.
+  **Allow saving translations**, **Allow adding events** and **Allow changing events**.
 - **To stop every agent**, turn off **Let AI agents use Hatli**.
+
+## Translate a message
+
+With **Allow saving translations** on, ask your agent to translate a message (or choose its **translate_message**
+prompt). Hatli shows the message in the translation, its pictures, links and layout as sent, under
+**Translated by** and the agent's name.
+
+- **Show original** above the message, or in ⋯, shows it as it came. **Show translation** shows the translation again,
+  without asking the agent.
+- The agent can read the translation back, to talk about the message with you.
 
 ## What an agent sees
 
