@@ -35,6 +35,8 @@ shows the conversation and its subject in the translation, each message's pictur
 
 - **Show original** above the message, or in ⋯, shows it as it came. **Show translation** shows the translation again,
   without asking the agent.
+- A conversation translated into more than one language: choose the language beside **Translated by**, or in ⋯ ▸
+  **Translation language**.
 - The agent can read the translation back, to talk about the message with you.
 
 ## What an agent sees
