@@ -238,7 +238,8 @@ settings. Hatli doesn't change any agent's settings itself.
 
 **What the agent can do.** Once connected, the agent starts Hatli's MCP server on your computer and talks to it
 directly, not over the internet. The server reads the mail and calendars kept on your computer (never changing them)
-and lets the agent list your accounts and folders, search your mail, read messages and conversations, write drafts,
+and lets the agent list your accounts and folders, search your mail, learn which message you have open in Hatli, read
+messages and conversations, write drafts,
 find events in your calendars and see what is in them, and, if you allow it, ask Hatli to add or change events or to
 show a message in the agent's translation.
 Settings ▸ AI agents lets you choose what it may see and do: which of your accounts (an account you add later stays

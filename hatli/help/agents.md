@@ -28,8 +28,8 @@ applies at once, to agents already connected too.
 
 ## Translate a message
 
-With **Allow saving translations** on, ask your agent to translate a message (or choose its **translate_message**
-prompt). Hatli shows the message in the translation, its pictures, links and layout as sent, under
+With **Allow saving translations** on, ask your agent to translate this email: the one open in Hatli (or choose its
+**translate_message** prompt). To translate another, name its sender or subject. Hatli shows the message in the translation, its pictures, links and layout as sent, under
 **Translated by** and the agent's name.
 
 - **Show original** above the message, or in ⋯, shows it as it came. **Show translation** shows the translation again,
