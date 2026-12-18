@@ -248,8 +248,9 @@ agent sees only the sender, date and subject), whom they went to, the names of t
 your mail, or only the last year, 90 or 30 days), whether it sees Sent, Spam and Trash (Spam and Trash are hidden unless
 you show them), the drafts waiting in Hatli, whether it may write drafts, whether it may see your calendar, and whether
 it may add or change events, and whether it may save translations of your messages (these three are off unless you
-turn them on); or nothing at all (*Let AI agents use Hatli*). What you
-leave out isn't there for the agent. Your choices apply at once.
+turn them on); or nothing at all (*Let AI agents use Hatli*). Each account can have its own choices, in place of
+these (its *Permissions* there): those of the account a message or event is in are what count. What you leave out
+isn't there for the agent. Your choices apply at once.
 
 **What an agent can't do.** It can't send, delete or move mail, delete events, or reach the internet through Hatli. A
 draft it writes waits in your Drafts, marked as written by an agent, until you review and send it yourself, and it never

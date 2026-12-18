@@ -42,6 +42,8 @@ shows the conversation and its subject in the translation, each message's pictur
 ## What an agent sees
 
 - **Accounts**: only the accounts turned on there. An account you add later stays off until you turn it on.
+- **One account its own way**: press **Permissions** beside it, and choose **On** or **Off** for any setting, or how far
+  back. **Default** follows the setting on the AI agents page. **Reset** makes them all Default again.
 - **Mail from**: All time, The last year, The last 90 days or The last 30 days. Agents don't see older messages.
 
 ## What an agent can never do
