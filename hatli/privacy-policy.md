@@ -38,13 +38,25 @@ sign-in token for your mail, which Hatli keeps in your system's keychain and use
 mail servers. Your address is taken from the sign-in: from Google, only when Google says it is verified; from
 Microsoft, as the name of the Microsoft account you signed in with.
 
-With a Google account, Hatli asks for access to your Gmail (the `https://mail.google.com/` scope, which IMAP and SMTP
-need) and your email address. It uses them only to show you your mail, keep it in step with Gmail, and send the mail
-you write, all on your computer. Hatli's use and transfer to any other app of information received from Google APIs
-will adhere to the
+With a Google account, Hatli asks Google for these permissions (scopes), each only for what it says:
+
+| Scope | What Hatli uses it for | When it is asked |
+|---|---|---|
+| `https://mail.google.com/` | Reading your mail, keeping it in step with Gmail (read, archived, moved, deleted), and sending the mail you write, over IMAP and SMTP, which need this scope | When you add the account |
+| `openid`, `email` | Your email address, to know which account you signed in to | When you add the account |
+| `https://www.googleapis.com/auth/contacts.readonly` | Copying your Google contacts into Hatli's Contacts (see *Contacts* below) | Only if you turn on *Sync contacts* |
+| `https://www.googleapis.com/auth/contacts` | Sending the contacts you add, change or delete in Hatli to your Google contacts | Only if you also turn on *Edit contacts* |
+| `https://www.googleapis.com/auth/calendar.readonly` | Copying your Google calendars into Hatli, and asking when an event's guests are busy (see *Calendars* below) | Only if you turn on *Sync calendar* |
+| `https://www.googleapis.com/auth/calendar.events` | Sending the events you add, change or delete in Hatli to your Google Calendar | Only if you also turn on *Edit calendar* |
+
+Hatli uses this Google user data only to give you its features, on your computer: to show you your mail, contacts
+and calendars, keep them in step with Google, and send what you write or change. It keeps a copy on your computer,
+encrypted (see *What Hatli keeps on your computer*), until you remove the account or turn the sync off. Hatli's use and
+transfer to any other app of information received from Google APIs will adhere to the
 [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including
-the Limited Use requirements. In particular, none of it reaches me, it is never sold, never used for advertising, and
-never read by people. It reaches another app only if you connect an AI agent to Hatli yourself (see *AI agents*).
+the Limited Use requirements. In particular, none of it reaches me or any server of mine (there is none), it is never
+sold, never used for advertising, never used to train AI or machine learning models, and never read by people. It
+reaches another app only if you connect an AI agent to Hatli yourself (see *AI agents*).
 
 With a Microsoft account (Outlook.com, Hotmail, Live, Microsoft 365), Hatli asks for access to your mail over IMAP
 and SMTP (`IMAP.AccessAsUser.All`, `SMTP.Send`), to stay signed in, and for your email address, and uses them only in
