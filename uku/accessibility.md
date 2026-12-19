@@ -4,7 +4,7 @@ permalink: /uku/accessibility/
 
 # Uku: Accessibility
 
-**Last updated: December 16, 2026**
+**Last updated: December 19, 2026**
 
 Uku should work for everyone: whether you read with a mouse, only the keyboard, a switch, your voice or a screen reader;
 whether you need more contrast, larger text, more space between the lines, less motion or the text read aloud. This page
@@ -137,6 +137,7 @@ Everything in Uku can be done without a mouse.
 | Back / forward | Alt+← / Alt+→ (Mac: also ⌘[ / ⌘]) |
 | Open a file / a folder | Ctrl+O / Ctrl+Shift+O |
 | Close the document / the workspace | Ctrl+W / Ctrl+Shift+W |
+| All your workspaces: find one, open it (Ctrl+Enter: in a new window), rename it (F2), delete it (Delete) | Ctrl+Shift+R |
 | Reload the document | F5 (Mac: ⌘R) |
 | Show or hide the sidebar | Ctrl+Shift+L (Mac: also ⌃⌘S) |
 | Edit / read | Ctrl+E |
