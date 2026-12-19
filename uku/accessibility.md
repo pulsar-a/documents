@@ -138,6 +138,8 @@ Everything in Uku can be done without a mouse.
 | Open a file / a folder | Ctrl+O / Ctrl+Shift+O |
 | Close the document / the workspace | Ctrl+W / Ctrl+Shift+W |
 | All your workspaces: find one, open it (Ctrl+Enter: in a new window), rename it (F2), delete it (Delete) | Ctrl+Shift+R |
+| Every command in one box: type a few letters, then Enter | Ctrl+Shift+P |
+| Go to a file of the workspace (Ctrl+Enter: side by side); in the same box, # for a heading, @ for a setting, : for a line | Ctrl+K |
 | Reload the document | F5 (Mac: ⌘R) |
 | Show or hide the sidebar | Ctrl+Shift+L (Mac: also ⌃⌘S) |
 | Edit / read | Ctrl+E |
