@@ -152,11 +152,14 @@ Everything in Uku can be done without a mouse.
 | Focus mode | F11 (Mac: also ⌃⌘F) |
 
 **The code editor**, where a link to a code file opens, works with the keyboard alone and has keys of its own (Settings
-▸ Keyboard ▸ *Code editor*): Ctrl+S saves, Ctrl+W closes a tab, Ctrl+Tab goes to the next, Ctrl+F finds and Ctrl+H
-replaces, Ctrl+G goes to a line (Mac: ⌘L), Ctrl+/ comments a line, Alt+↑ / Alt+↓ move it, Alt+Z wraps long lines,
+▸ Keyboard ▸ *Editor*, which you can change apart from Uku's): Ctrl+S saves, Ctrl+W closes a tab, Ctrl+Tab goes to the
+next, Ctrl+F finds and Ctrl+H replaces, Ctrl+G goes to a line (Mac: ⌘L), Ctrl+/ comments a line, Ctrl+D duplicates
+it (Mac: ⌘⇧D), Ctrl+Shift+K deletes it, Alt+↑ / Alt+↓ move it, Alt+Z wraps long lines,
 Ctrl+= / Ctrl+- / Ctrl+0 change the text size, and Esc takes away the mark of the lines the link named. F6 goes
 from its tabs to the text and the bar (Tab indents in the text); each tab, button and box has a name for screen
-readers, and a tab with unsaved changes says so.
+readers, and a tab with unsaved changes says so. F1 there lists the editor's keys. The same line keys work while you
+edit Markdown (Ctrl+E). Settings ▸ Editor sets its text size, line numbers, word wrap and how the linked lines are
+marked.
 
 **F1** lists every shortcut, grouped as in Settings ▸ Keyboard. ↑ / ↓ go from one shortcut to the next, Home / End to
 the first and the last, Page Up / Page Down a screen at a time, and Tab from group to group; a screen reader reads each

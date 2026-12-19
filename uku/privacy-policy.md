@@ -163,7 +163,7 @@ own policies.
 
 Web and email links in a document open in your browser or email app when you click them; other files open in the app
 your system uses for them, or in the app you pick from a link's menu (*Open with*). A link to code opens in Uku's own
-code editor, or in the editor you choose in Settings ▸ Files, at the line it names; Uku's editor sends nothing anywhere. What happens on those websites and in those apps is up to them.
+code editor, or in the editor you choose in Settings ▸ Editor, at the line it names; Uku's editor sends nothing anywhere. What happens on those websites and in those apps is up to them.
 
 ## Children
 
