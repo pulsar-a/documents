@@ -59,7 +59,8 @@ files in its own folder. Settings ▸ Advanced shows where they are and opens th
   the app (⋯ ▸ Recent ▸ *Clear list*).
 - **Workspaces** are kept one small file each, in a `workspaces` folder there: a workspace's name, its folders (their
   paths on your computer), and what you set in it: pinned files, folder colors, the files you read in it and the
-  documents you had side by side. Uku never writes into the folders you open. The first time a version with
+  documents you had side by side, and the icons you gave them. A picture you choose as an icon is kept as a small copy
+  in an `icons` folder there; the file you chose isn't read again. Uku never writes into the folders you open. The first time a version with
   workspaces of their own starts, it keeps a copy of your earlier settings beside them, as
   `settings.before-workspaces.json`.
 - **Themes of your own** (Settings ▸ Appearance, *Edit* on *Custom light* or *Custom dark*), once you change one, are
