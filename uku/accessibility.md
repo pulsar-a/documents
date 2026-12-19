@@ -184,7 +184,8 @@ make the sidebar or a side wider or narrower, Tab to the line between them and p
 with another app, copy its address and more) opens with the context-menu key too, and so does the page's own menu
 (copy, copy as Markdown or as a quote for an AI agent, copy a link to the section, find or search for the selected
 words, edit here, read aloud). Pictures can be reached with Tab and
-opened larger with Enter (Esc closes them).
+opened larger with Enter; diagrams and formulas with their *Enlarge* tool. There, + and − zoom, 0 fits it to the
+window, 1 shows its actual size, the arrow keys move around it and Esc closes it.
 
 **Easy to hit and to name.** Every button and box you can click is at least 24 × 24 pixels, even where it looks
 smaller, such as a task's box or the × buttons. Every control's name contains the words it shows (or its tooltip's), so
