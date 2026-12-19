@@ -55,7 +55,8 @@ files in its own folder. Settings ▸ Advanced shows where they are and opens th
 - **Settings** hold your appearance, reading, accessibility (such as text spacing, the reading ruler and the read
   aloud voice and speed) and language choices, your keyboard shortcuts, the window's size and
   position, the workspace and the documents you had open, your list of recent files, folders and workspaces (their
-  paths on your computer), and your choices for updates, web pictures and AI agents. You can clear the recent list in
+  paths on your computer), the code editor you chose and its command line, and your choices for updates, web pictures
+  and AI agents. You can clear the recent list in
   the app (⋯ ▸ Recent ▸ *Clear list*).
 - **Workspaces** are kept one small file each, in a `workspaces` folder there: a workspace's name, its folders (their
   paths on your computer), and what you set in it: pinned files, folder colors, the files you read in it and the
@@ -161,7 +162,8 @@ own policies.
 ## Links
 
 Web and email links in a document open in your browser or email app when you click them; other files open in the app
-your system uses for them, or in the app you pick from a link's menu (*Open with*). What happens on those websites and in those apps is up to them.
+your system uses for them, or in the app you pick from a link's menu (*Open with*). A link to code can open in the
+editor you choose in Settings ▸ Files, at the line it names. What happens on those websites and in those apps is up to them.
 
 ## Children
 
