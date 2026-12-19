@@ -4,7 +4,7 @@ permalink: /uku/privacy/
 
 # Uku: Privacy Policy
 
-**Last updated: December 16, 2026**
+**Last updated: December 19, 2026**
 
 Uku is a Markdown reader for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Uku.
@@ -43,8 +43,8 @@ your computer, and I receive nothing from it.
 
 ## What Uku keeps on your computer
 
-Uku keeps a settings file, the themes you make yourself and, only when something goes wrong, log files in its own
-folder. Settings ▸ Advanced shows where they are and opens them.
+Uku keeps a settings file, your workspaces, the themes you make yourself and, only when something goes wrong, log
+files in its own folder. Settings ▸ Advanced shows where they are and opens them.
 
 | Edition | Folder |
 |---|---|
@@ -54,9 +54,14 @@ folder. Settings ▸ Advanced shows where they are and opens them.
 
 - **Settings** hold your appearance, reading, accessibility (such as text spacing, the reading ruler and the read
   aloud voice and speed) and language choices, your keyboard shortcuts, the window's size and
-  position, the folders of your workspace and the documents you had open, your pinned files and folder colors, your
-  list of recent files and folders (their paths on your computer), and your choices for updates, web pictures and AI
-  agents. You can clear the recent list in the app (⋯ ▸ Recent ▸ *Clear list*).
+  position, the workspace and the documents you had open, your list of recent files, folders and workspaces (their
+  paths on your computer), and your choices for updates, web pictures and AI agents. You can clear the recent list in
+  the app (⋯ ▸ Recent ▸ *Clear list*).
+- **Workspaces** are kept one small file each, in a `workspaces` folder there: a workspace's name, its folders (their
+  paths on your computer), and what you set in it: pinned files, folder colors, the files you read in it and the
+  documents you had side by side. Uku never writes into the folders you open. The first time a version with
+  workspaces of their own starts, it keeps a copy of your earlier settings beside them, as
+  `settings.before-workspaces.json`.
 - **Themes of your own** (Settings ▸ Appearance, *Edit* on *Custom light* or *Custom dark*), once you change one, are
   kept as two small files of colors in a `themes` folder there.
 - **Copies of the documents you read**: to show what changed in a document since you last read it, Uku keeps a
