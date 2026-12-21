@@ -29,7 +29,8 @@ answer goes, and warns you when the event clashes with another.
 - For a Gmail account with **Edit calendar** on, an answer to a meeting in its Google calendar is set in the event at
   Google instead, and Google tells the organizer. No message goes, and nothing is in Sent.
 
-In Calendar, **Needs reply** lists the invitations you haven't answered.
+In Calendar, **Needs reply** in the sidebar lists the invitations you haven't answered, and **Declined** the ones you
+declined. To go back to your calendar, choose **Back** (the arrow at the top left).
 
 ## Adding and changing events
 
@@ -93,6 +94,7 @@ who gets it, and send it yourself. The file leaves out the event's guests, so th
 | Move an event a day | <kbd>Alt</kbd>+<kbd>←</kbd> <kbd>Alt</kbd>+<kbd>→</kbd> |
 | Move an event 15 minutes earlier or later | <kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>Alt</kbd>+<kbd>↓</kbd> |
 | Make an event end 15 minutes earlier or later | <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd> <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↓</kbd> |
+| Go back from Needs reply or Declined | <kbd>Esc</kbd> |
 
 A moved event has **Undo**, as a dragged one has. An event with guests opens instead, with its new times, so you can
 email them the changes.
