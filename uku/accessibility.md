@@ -160,8 +160,8 @@ it (Mac: ⌘⇧D), Ctrl+Shift+K deletes it, Alt+↑ / Alt+↓ move it, Alt+Z wra
 Ctrl+= / Ctrl+- / Ctrl+0 change the text size, and Esc takes away the mark of the lines the link named. F6 goes
 from its tabs to the text and the bar (Tab indents in the text); each tab, button and box has a name for screen
 readers, and a tab with unsaved changes says so. The context-menu key (or Shift+F10) opens the menu of the text
-(each command with its keys) or of a tab (close the others, copy its path…). F1 there lists the editor's keys. The same line keys work while you
-edit Markdown (Ctrl+E). Settings ▸ Editor sets its text size, line numbers, word wrap and how the linked lines are
+(each command with its keys) or of a tab (close the others, copy its path…). F1 there lists the editor's keys. The same line keys, and the same menu
+(with bold, italic and lists), work while you edit Markdown (Ctrl+E). Settings ▸ Editor sets its text size, line numbers, word wrap and how the linked lines are
 marked.
 
 **F1** lists every shortcut, grouped as in Settings ▸ Keyboard. ↑ / ↓ go from one shortcut to the next, Home / End to
