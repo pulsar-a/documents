@@ -26,6 +26,8 @@ answer goes, and warns you when the event clashes with another.
 - Your answer is sent to the organizer as a message ("Accepted:", "Tentative:" or "Declined:" and the event's
   title). Until it goes, the card counts down, with **Send Now** and **Undo**.
 - Once sent, your answer is in Sent, not in the conversation.
+- For a Gmail account with **Edit calendar** on, an answer to a meeting in its Google calendar is set in the event at
+  Google instead, and Google tells the organizer. No message goes, and nothing is in Sent.
 
 In Calendar, **Needs reply** lists the invitations you haven't answered.
 

@@ -4,7 +4,7 @@ permalink: /hatli/privacy/
 
 # Hatli: Privacy Policy
 
-**Last updated: December 18, 2026**
+**Last updated: December 21, 2026**
 
 Hatli is an email app for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Hatli.
@@ -47,7 +47,7 @@ With a Google account, Hatli asks Google for these permissions (scopes), each on
 | `https://www.googleapis.com/auth/contacts.readonly` | Copying your Google contacts into Hatli's Contacts (see *Contacts* below) | Only if you turn on *Sync contacts* |
 | `https://www.googleapis.com/auth/contacts` | Sending the contacts you add, change or delete in Hatli to your Google contacts | Only if you also turn on *Edit contacts* |
 | `https://www.googleapis.com/auth/calendar.readonly` | Copying your Google calendars into Hatli, and asking when an event's guests are busy (see *Calendars* below) | Only if you turn on *Sync calendar* |
-| `https://www.googleapis.com/auth/calendar.events` | Sending the events you add, change or delete in Hatli to your Google Calendar | Only if you also turn on *Edit calendar* |
+| `https://www.googleapis.com/auth/calendar.events` | Sending the events you add, change or delete in Hatli, and your answers to invitations in it, to your Google Calendar | Only if you also turn on *Edit calendar* |
 
 Hatli uses this Google user data only to give you its features, on your computer: to show you your mail, contacts
 and calendars, keep them in step with Google, and send what you write or change. It keeps a copy on your computer,
@@ -150,10 +150,10 @@ or your own domain, signing in as it does for the mail, from Google Calendar (th
 Google asks you first to let Hatli see your calendars (the `calendar.readonly` scope, used under the same Limited Use
 terms as your mail), or from Microsoft Graph for Outlook, for which Microsoft asks you first. Hatli only reads them, unless you also turn on *Edit calendar* for the account (it is off until you
 do): then an event you add, change or delete in Hatli in one of its calendars is sent to that same provider, and only
-that change (when you open a guest's answer to an invitation you sent, that guest's answer in the event counts as one) (Google asks you first to let Hatli change your calendar events, the `calendar.events` scope; Microsoft,
+that change (when you open a guest's answer to an invitation you sent, that guest's answer in the event counts as one; your own answer to an invitation in a Google calendar is set in its event there instead of sent as a message) (Google asks you first to let Hatli change your calendar events, the `calendar.events` scope; Microsoft,
 the `Calendars.ReadWrite` scope). Hatli never writes over a change made there meanwhile (at Outlook, it looks for one
 just before it writes), and never lets your provider send its guests anything, except Outlook, which itself emails an
-event's guests its invitation, changes and cancellation when you add, change or delete an event that has guests. A change waiting to
+event's guests its invitation, changes and cancellation when you add, change or delete an event that has guests, and Google, which tells an invitation's organizer your answer. A change waiting to
 be sent is kept with the copy. Without *Edit calendar*, events you add in Hatli to a synced calendar, and your answers
 to invitations, are kept with the copy on your computer and aren't sent to the server (an answer goes to the organizer
 as a message, as described above). **The copy is encrypted** the same way, with its own random key; where
