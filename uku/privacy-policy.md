@@ -4,7 +4,7 @@ permalink: /uku/privacy/
 
 # Uku: Privacy Policy
 
-**Last updated: December 19, 2026**
+**Last updated: December 22, 2026**
 
 Uku is a Markdown reader for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Uku.
@@ -55,7 +55,7 @@ files in its own folder. Settings ▸ Advanced shows where they are and opens th
 - **Settings** hold your appearance, reading, accessibility (such as text spacing, the reading ruler and the read
   aloud voice and speed) and language choices, your keyboard shortcuts, the window's size and
   position (and the code editor window's), the workspace and the documents you had open, your list of recent files, folders and workspaces (their
-  paths on your computer), the code editor you chose and its command line, and your choices for updates, web pictures
+  paths on your computer), the documents you turned with *Text direction* (their paths, the last 200), the code editor you chose and its command line, and your choices for updates, web pictures
   and AI agents. You can clear the recent list in
   the app (⋯ ▸ Recent ▸ *Clear list*).
 - **Workspaces** are kept one small file each, in a `workspaces` folder there: a workspace's name, its folders (their
@@ -65,8 +65,8 @@ files in its own folder. Settings ▸ Advanced shows where they are and opens th
   folder beside the others, so you can undo it, and removed for good after 30 days. Uku never writes into the folders you open. The first time a version with
   workspaces of their own starts, it keeps a copy of your earlier settings beside them, as
   `settings.before-workspaces.json`.
-- **Themes of your own** (Settings ▸ Appearance, *Edit* on *Custom light* or *Custom dark*), once you change one, are
-  kept as two small files of colors in a `themes` folder there.
+- **Themes of your own** (Settings ▸ Appearance, *Edit* on *Custom light* or *Custom dark*; Settings ▸ Editor, *Edit
+  custom theme*), once you change one, are kept as small files of colors in a `themes` folder there.
 - **Copies of the documents you read**: to show what changed in a document since you last read it, Uku keeps a
   compressed copy of each document you read (at most 64 MB in all, the oldest removed first) in a `read` folder there.
   Turn off Settings ▸ Reading ▸ *Show what changed* and Uku keeps none and deletes them.

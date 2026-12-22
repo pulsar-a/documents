@@ -4,7 +4,7 @@ permalink: /uku/accessibility/
 
 # Uku: Accessibility
 
-**Last updated: December 21, 2026**
+**Last updated: December 22, 2026**
 
 Uku should work for everyone: whether you read with a mouse, only the keyboard, a switch, your voice or a screen reader;
 whether you need more contrast, larger text, more space between the lines, less motion or the text read aloud. This page
@@ -33,6 +33,9 @@ otherwise. These are the default shortcuts: you can change any of them in Settin
   its picture in Settings ▸ Appearance opens its colors: the page, the text, the accent, the colors of code and more.
   Click a color to pick it with a color picker, or write it as text; what you change shows at once. Set only the
   colors you care about and Uku works out the rest. It tells you when two colors are too close to read.
+- **The editors' look.** The Markdown editor and the code editor each have a theme of their own, whatever Uku's theme
+  is: Solarized, GitHub, Gruvbox (light or dark), One Dark, Monokai, Dracula, Nord, Tokyo Night, or one you make the
+  same way, with *Edit custom theme*. Each has its own font too, and the Markdown editor its own text size: Settings ▸ Editor.
 - **High contrast, dark or light.** *High contrast* is black with white text, a yellow accent and a cyan focus ring;
   *High contrast light* is white with black text, dark blue links and a purple focus ring, at 7:1 or more. In both,
   alerts and messages are outlined instead of tinted. Settings ▸ Accessibility ▸ Vision has a *High contrast* switch.
@@ -76,7 +79,7 @@ otherwise. These are the default shortcuts: you can change any of them in Settin
   they take you. Formulas are read in words, pictures by their
   description and diagrams by what they show. Settings ▸ Accessibility ▸ Read aloud sets the voice, the speed and
   whether code is read too. With *Automatic*, Uku picks a voice in the document's language (from `lang` in its front
-  matter), and tells you if your computer has none. Uku uses only voices installed on your computer, never an online
+  matter, else from its letters for Arabic, Hebrew, Persian and Urdu), and tells you if your computer has none. Uku uses only voices installed on your computer, never an online
   service.
 
 ## Not just color
@@ -85,7 +88,7 @@ Nothing in Uku is told only by color:
 
 - Alerts (*Note*, *Tip*, *Important*, *Warning*, *Caution*) have an icon and their name, not only a tint.
 - Links are underlined as well as colored, and show what a click does: a link to a place on the same page has a dotted
-  underline, a link that leaves Uku (a website, an email address, a file another app opens) has a small ↗, and a link
+  underline, a link that leaves Uku (a website, an email address, a file another app opens) has a small arrow, and a link
   to a file that doesn't exist has a dashed underline and, when clicked, says *Not found: …*.
 - Done tasks are struck through as well as muted, and their box is ticked.
 - Find in the document marks the current match with an outline as well as a stronger color, and says *3 of 12*.
@@ -143,6 +146,7 @@ Everything in Uku can be done without a mouse.
 | Reload the document | F5 (Mac: ⌘R) |
 | Show or hide the sidebar | Ctrl+Shift+L (Mac: also ⌃⌘S) |
 | Edit / read | Ctrl+E |
+| Turn the page to be read from the other side (right to left, or back) | Ctrl+Shift+X |
 | Open a document side by side / go to side 1–4 | Ctrl+\ / Ctrl+1 to Ctrl+4 |
 | Read aloud: start, pause, go on | Ctrl+Shift+U |
 | Read aloud: previous / next sentence | Alt+Shift+← / Alt+Shift+→ |
@@ -161,7 +165,7 @@ Ctrl+= / Ctrl+- / Ctrl+0 change the text size, and Esc takes away the mark of th
 from its tabs to the text and the bar (Tab indents in the text); each tab, button and box has a name for screen
 readers, and a tab with unsaved changes says so. The context-menu key (or Shift+F10) opens the menu of the text
 (each command with its keys) or of a tab (close the others, copy its path…). F1 there lists the editor's keys. The same line keys, and the same menu
-(with bold, italic and lists), work while you edit Markdown (Ctrl+E). Settings ▸ Editor sets its text size, line numbers, word wrap and how the linked lines are
+(with bold, italic and lists), work while you edit Markdown (Ctrl+E). Settings ▸ Editor sets its theme, font, text size, line numbers, word wrap and how the linked lines are
 marked.
 
 **F1** lists every shortcut, grouped as in Settings ▸ Keyboard. ↑ / ↓ go from one shortcut to the next, Home / End to
@@ -218,7 +222,8 @@ Uku tells screen readers how a document is built, not just its text:
   *Show as text* in a diagram's tools puts the same text on the page for everyone.
 - **Alerts, quotes and footnotes** are named, so you know where you are.
 - **Links** are reached with Tab and read as links, with their address.
-- **The document's language.** When a document's front matter gives a language (`lang: tt`) other than Uku's, the page
+- **The document's language.** When a document's front matter gives a language (`lang: tt`) other than Uku's, or its
+  letters show that it is in Arabic, Hebrew, Persian or Urdu, the page
   and *Where am I* say so (*Language: Tatar*).
 - **The window.** The page is a document named by the document's title; the sidebar is navigation, the search and find
   are search, the toolbar is a toolbar. Side by side, each side is named, and moving between them is announced.
