@@ -40,7 +40,7 @@ Hatli's access in your provider's settings.
 
 1. Open the account's settings (**Edit account**).
 2. Under **Sign-in**, choose **Sign in with Google** or **Sign in with Microsoft**, and sign in in your browser.
-3. When Hatli shows that you're signed in, choose **Save**. The new sign-in is kept only when you save.
+   Hatli connects again at once.
 
 ## Offline, or the server can't be reached
 
