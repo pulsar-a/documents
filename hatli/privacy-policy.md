@@ -92,6 +92,8 @@ Settings ▸ Storage shows how much space each part takes and opens the folder.
   (AES-GCM), with a random key kept in your system's keychain.
 - **Translations** of your messages that an AI agent saves, if you allow it: kept with that account's mail, encrypted
   the same way, until the message is gone.
+- **Your last 20 cleanups**: when each was made, and which messages it moved, from and to which folder, and their size,
+  so that you can undo it. Kept with each account's mail, encrypted the same way.
 - **Your accounts and account groups**: their names, addresses, servers, colors, icons and signatures. A picture you
   choose for an account or a group, or for a signature (a company's logo, `signatures`), is saved as Hatli's own small
   copy, without anything else the file held. A signature's pictures go inside the messages it is under.

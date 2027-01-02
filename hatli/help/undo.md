@@ -29,6 +29,8 @@ Deleting a conversation that is already in **Trash** or **Spam** deletes it fore
 <kbd>Del</kbd>, or with **Delete Forever** in its right-click menu. Hatli always asks first, because the conversation is
 deleted from your mail server too and can't be brought back.
 
+To delete everything in Trash, see [Empty Trash](clean-up.md#empty-trash).
+
 ## Undo send
 
 After you choose **Send**, the message waits a few seconds before it goes, so you can take it back:
