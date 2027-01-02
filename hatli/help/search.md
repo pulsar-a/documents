@@ -37,10 +37,12 @@ words: `from:anna has:attachment invoice`.
 | `in:sent` | messages in that folder, in every account |
 | `after:2026-11-01` | messages from that day on |
 | `before:2026-11-01` | messages before that day |
+| `larger:5mb` | messages larger than that, attachments included |
 
 - `in:` takes `inbox`, `sent`, `drafts`, `archive`, `spam` or `trash`, and looks there whichever mailbox is shown.
 - A `-` before a search word leaves those messages out: `-is:read`, `-in:trash`.
 - `after:` and `before:` also take a month (`2026-11`) or a year (`2026`).
+- `larger:` takes `kb`, `mb` or `gb`.
 - A value with spaces goes in quotes: `from:"Anna Lee"`.
 - A search word Hatli doesn't know is searched as an ordinary word.
 - `has:unsubscribe` doesn't find mail that Hatli downloaded before December 2026.
@@ -51,6 +53,7 @@ The filter button beside the search box narrows the list and the search at once:
 
 - **Search in**: This mailbox, All mail in this group, or All accounts.
 - **Account**, **From** and **Date** (Today, Last 7 days, Last 30 days, This year).
+- **Size**: messages larger than 1, 5, 10 or 25 MB.
 - **Subject only**: your words are looked for in the subject alone.
 - **Only**: Unread, Flagged, Attachments.
 
