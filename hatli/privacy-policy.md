@@ -4,7 +4,7 @@ permalink: /hatli/privacy/
 
 # Hatli: Privacy Policy
 
-**Last updated: December 21, 2026**
+**Last updated: January 2, 2027**
 
 Hatli is an email app for Windows, macOS and Linux made by Dinar Garipov ("I", "me"). This policy explains what
 happens to your information when you use Hatli.
@@ -44,9 +44,9 @@ With a Google account, Hatli asks Google for these permissions (scopes), each on
 |---|---|---|
 | `https://mail.google.com/` | Reading your mail, keeping it in step with Gmail (read, archived, moved, deleted), and sending the mail you write, over IMAP and SMTP, which need this scope | When you add the account |
 | `openid`, `email` | Your email address, to know which account you signed in to | When you add the account |
-| `https://www.googleapis.com/auth/contacts.readonly` | Copying your Google contacts into Hatli's Contacts (see *Contacts* below) | Only if you turn on *Sync contacts* |
+| `https://www.googleapis.com/auth/contacts.readonly` | Copying your Google contacts into Hatli's Contacts (see *Contacts* below) | Only if *Sync contacts* is on for the account (when you add it, it is, until you turn it off) |
 | `https://www.googleapis.com/auth/contacts` | Sending the contacts you add, change or delete in Hatli to your Google contacts | Only if you also turn on *Edit contacts* |
-| `https://www.googleapis.com/auth/calendar.readonly` | Copying your Google calendars into Hatli, and asking when an event's guests are busy (see *Calendars* below) | Only if you turn on *Sync calendar* |
+| `https://www.googleapis.com/auth/calendar.readonly` | Copying your Google calendars into Hatli, and asking when an event's guests are busy (see *Calendars* below) | Only if *Sync calendar* is on for the account (when you add it, it is, until you turn it off) |
 | `https://www.googleapis.com/auth/calendar.events` | Sending the events you add, change or delete in Hatli, and your answers to invitations in it, to your Google Calendar | Only if you also turn on *Edit calendar* |
 
 Hatli uses this Google user data only to give you its features, on your computer: to show you your mail, contacts
@@ -60,7 +60,7 @@ reaches another app only if you connect an AI agent to Hatli yourself (see *AI a
 
 With a Microsoft account (Outlook.com, Hotmail, Live, Microsoft 365), Hatli asks for access to your mail over IMAP
 and SMTP (`IMAP.AccessAsUser.All`, `SMTP.Send`), to stay signed in, and for your email address, and uses them only in
-the same way. If you turn on *Sync contacts* or *Sync calendar* for it, Hatli also asks to read your contacts
+the same way. If *Sync contacts* or *Sync calendar* is on for it, Hatli also asks to read your contacts
 (`Contacts.Read`) or your calendars (`Calendars.Read`) through Microsoft Graph, and only reads them, unless you also
 turn on *Edit calendar*: then it asks to change your calendars too (`Calendars.ReadWrite`), and uses that only to send
 the events you add, change or delete in Hatli.
@@ -132,7 +132,7 @@ None of this leaves your computer. **Removing an account** removes its mail, its
 computer (the mail stays on your provider's servers). Uninstalling Hatli doesn't always remove its folders: to remove
 everything, also delete them.
 
-Contacts: if you turn on *Sync contacts* for an account (Add account asks; the account's settings change it), Hatli
+Contacts: if *Sync contacts* is on for an account (when you add it, it is, until you turn it off; the account's settings change it), Hatli
 copies that account's address book from your own provider into Contacts: from its contacts server (CardDAV) for
 iCloud, Fastmail, Yahoo or your own domain, from Google's contacts (the People API) for Gmail, or from Microsoft
 Graph for Outlook (read only), for which Google or Microsoft asks you first to let Hatli see your contacts. Hatli only reads them, unless you also turn on *Edit contacts* for the
@@ -144,7 +144,7 @@ over, or deletes, a contact changed there meanwhile. A change waiting to be sent
 where there is no keychain (a Linux system without a keyring) it is kept only in memory while Hatli runs. Turning the switch off, or
 removing the account, removes the copy and its key from your computer.
 
-Calendars: if you turn on *Sync calendar* for an account (Add account asks; the account's settings change it), Hatli
+Calendars: if *Sync calendar* is on for an account (when you add it, it is, until you turn it off; the account's settings change it), Hatli
 copies that account's calendars from your own provider: from its calendar server (CalDAV) for iCloud, Fastmail, Yahoo
 or your own domain, signing in as it does for the mail, from Google Calendar (the Calendar API) for Gmail, for which
 Google asks you first to let Hatli see your calendars (the `calendar.readonly` scope, used under the same Limited Use
