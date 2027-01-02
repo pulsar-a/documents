@@ -242,20 +242,22 @@ settings. Hatli doesn't change any agent's settings itself.
 directly, not over the internet. The server reads the mail and calendars kept on your computer (never changing them)
 and lets the agent list your accounts and folders, search your mail, learn which message you have open in Hatli, read
 messages and conversations, write drafts,
-find events in your calendars and see what is in them, and, if you allow it, ask Hatli to add or change events or to
-show a message in the agent's translation.
+find events in your calendars and see what is in them, count your mail by sender, mailing list, year and size, and, if
+you allow it, ask Hatli to add or change events, to show a message in the agent's translation, or to suggest a cleanup
+of your mail to you (it then also sees how much spam came from each domain).
 Settings ▸ AI agents lets you choose what it may see and do: which of your accounts (an account you add later stays
 hidden from agents until you turn it on there), whether it may find and open messages at all, their text (when off, an
 agent sees only the sender, date and subject), whom they went to, the names of their attachments, how far back (all
 your mail, or only the last year, 90 or 30 days), whether it sees Sent, Spam and Trash (Spam and Trash are hidden unless
 you show them), the drafts waiting in Hatli, whether it may write drafts, whether it may see your calendar, and whether
-it may add or change events, and whether it may save translations of your messages (these three are off unless you
-turn them on); or nothing at all (*Let AI agents use Hatli*). Each account can have its own choices, in place of
-these (its *Permissions* there): those of the account a message or event is in are what count. What you leave out
+it may add or change events, whether it may save translations of your messages, and whether it may suggest
+cleanups (these four are off unless you turn them on); or nothing at all (*Let AI agents use Hatli*). Each account
+can have its own choices, in place of these (its *Permissions* there): those of the account a message or event is in are what count. What you leave out
 isn't there for the agent. Your choices apply at once.
 
 **What an agent can't do.** It can't send, delete or move mail, delete events, or reach the internet through Hatli. A
-draft it writes waits in your Drafts, marked as written by an agent, until you review and send it yourself, and it never
+cleanup it suggests waits in Hatli, encrypted, until you decide (Hatli drops it after a day), and nothing moves unless
+you approve it there. A draft it writes waits in your Drafts, marked as written by an agent, until you review and send it yourself, and it never
 carries an attachment. An event it adds never has guests, and it can change only your own events without guests that
 don't repeat, so nothing it does emails anyone. Hatli makes the change while it is open, as if you had made it (so it
 reaches your calendar's server only if you let Hatli change that account's calendar), names the agent, and lets you

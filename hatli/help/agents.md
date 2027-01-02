@@ -23,7 +23,7 @@ applies at once, to agents already connected too.
 
 - **By default** an agent can find and read your mail (Spam and Trash excepted), write drafts, and see your calendar.
 - **Off until you turn them on**: **Show Spam** (spam often holds mail written to trick an agent), **Show Trash**,
-  **Allow saving translations**, **Allow adding events** and **Allow changing events**.
+  **Allow saving translations**, **Allow suggesting cleanups**, **Allow adding events** and **Allow changing events**.
 - **To stop every agent**, turn off **Let AI agents use Hatli**.
 
 ## Translate a message
@@ -39,6 +39,12 @@ shows the conversation and its subject in the translation, each message's pictur
   **Translation language**.
 - The agent can read the translation back, to talk about the message with you.
 
+## Clean up your mail
+
+With **Allow suggesting cleanups** on, ask your agent to help clean up your mail (or choose its **clean_up_mail**
+prompt). It sees how much mail you have by sender, mailing list, year and size, and how much spam from each domain. What
+it suggests waits for you in [Clean Up](clean-up.md), where you decide.
+
 ## What an agent sees
 
 - **Accounts**: only the accounts turned on there. An account you add later stays off until you turn it on.
@@ -50,7 +56,7 @@ shows the conversation and its subject in the translation, each message's pictur
 
 - **Send a message.** When an agent writes a draft, Hatli tells you ("wrote a draft for you to check"), and the
   draft shows who wrote it. You review and send it yourself.
-- **Delete or move mail.**
+- **Delete or move mail.** It can only suggest a cleanup, if you allow that.
 - **Delete an event.** Events an agent adds or changes show up while Hatli is open, and you can undo them.
 - **Open an attachment.**
 

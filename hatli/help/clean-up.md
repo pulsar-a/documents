@@ -36,13 +36,24 @@ moved or flagged after the window opened stays where it is.
 
 Then the window shows what was moved:
 
-- **Undo** puts the messages back in the folders they came from, as long as they are in Trash or the archive.
+- **Undo** puts the messages back in the folders they came from, as long as they are where the cleanup put them.
 - **Show in Trash** opens Trash.
 - **Delete Forever** deletes this cleanup's messages that are still in Trash. Hatli asks first.
 
 Mail in Trash takes up space until it is deleted. Your mail provider may empty Trash on its own.
 
 **Earlier cleanups** opens what your last 20 cleanups moved.
+
+## Suggestions from an AI agent
+
+Your [AI agent](agents.md) can suggest a cleanup too, if you turn on **Allow suggesting cleanups** in
+Settings ▸ AI agents. Suggestions wait for you at the top of this window for a day:
+
+- **Review** shows the messages and the agent's reasons. Nothing moves until you choose **Clean Up**.
+- Hatli keeps the mail listed under *Your call* above, mail from the last 30 days, and mail suggested for Trash that
+  isn't a newsletter, until you decide.
+- **Suspicious** lists messages the agent thinks were written to trick it: choose **Keep** or **Move to spam**.
+- **Dismiss** removes the suggestion.
 
 ## Empty Trash
 
